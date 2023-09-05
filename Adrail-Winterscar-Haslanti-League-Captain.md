@@ -2,7 +2,9 @@
 <html>
 <body>
 
-<img src="https://drive.google.com/file/d/1_-EcigvYrKLBrqKylvn2k-cZtsHpj79k/view?usp=drivesdk" alt="Adrail Winterscar" width="945" height="777">
+<img src="
+![starryai-0-1006524634-1-0-photo](https://github.com/Onigato/ExaltedHonese/assets/143977794/d1aa23e5-e287-49ce-a231-95dbf47703ea)
+" alt="Adrail Winterscar" width="945" height="777">
 
 </body>
 </html>

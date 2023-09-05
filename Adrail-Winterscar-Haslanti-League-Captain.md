@@ -1,0 +1,8 @@
+#**Adrail Winterscar Captain of the Hailstorm**
+
+He has similar features to those of Deshan and other Northerners. His hair is black but streaked with lines of silver. He stands about 5’10” tall and has weathered features. His most prominent feature is a scar that is visible from his collar bone that leads across his face and over his left eye. He is built sturdy and leith like any good sailor would be he wears pants made of linen dyed dark gray along with a simple linen shirt. And a dark leather vest. He has a satchel made of strange foreign leather. He is fast and whitty with a whip he keeps tucked up under the back of his vest. He has a thick accent similar to that of a victorian era street thug. 
+
+He is the current Captain of the Hailstorm a class 2 Airship under the direction of the Haslanti League based out of Iceholm. He works for the Prosperouse man called Rimebeard former captain of the Hailstorm. He is trying to bring prosperity to his captain and the league in hopes he with be made a prosperouse man himself someday. He and his crew are on a mission to deliver their cargo to Hon as part of a diplomatic envoy trying to establish trade relations with the Honesse Empire. THeir cargo is a diplomat and their retainers and assistants. He also has machinations of his own design to develop new materials for the construction of his own fleet of Airships to transport goods across the League.
+
+THe Crew of the Hailstorm:
+`<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ81z2juxxai56Xgajx1Y6QFqzFRyq0J2BUPRVqhTlSEhiIJStMfofKE9eEnEmy2FK5S-puUzXtGKvL/pubhtml?widget=true&amp;headers=false"></iframe>`

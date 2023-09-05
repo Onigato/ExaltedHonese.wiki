@@ -4,7 +4,7 @@
 
 <img src="
 ![starryai-0-1006524634-1-0-photo](https://github.com/Onigato/ExaltedHonese/assets/143977794/d1aa23e5-e287-49ce-a231-95dbf47703ea)
-" alt="Adrail Winterscar" width="945" height="777">
+" alt="Adrail Winterscar" width="auto" height="auto">
 
 </body>
 </html>

@@ -1,3 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img src="https://drive.google.com/file/d/1_-EcigvYrKLBrqKylvn2k-cZtsHpj79k/view?usp=drivesdk" alt="Adrail Winterscar" width="945" height="777">
+
+</body>
+</html>
+
 ### Adrail Winterscar Captain of the Hailstorm
 
 He has similar features to those of Deshan and other Northerners. His hair is black but streaked with lines of silver. He stands about 5’10” tall and has weathered features. His most prominent feature is a scar that is visible from his collar bone that leads across his face and over his left eye. He is built sturdy and leith like any good sailor would be he wears pants made of linen dyed dark gray along with a simple linen shirt. And a dark leather vest. He has a satchel made of strange foreign leather. He is fast and whitty with a whip he keeps tucked up under the back of his vest. He has a thick accent similar to that of a victorian era street thug. 

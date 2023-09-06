@@ -18,6 +18,13 @@ Kaizoku will normally wear usually darker neutral color such as black or a dark 
 ### Childhood
 ### Magistrate
 ### Personal life
+Kaizoku has been engaged to multiple people over the years who either needed to cancel the engagement or were caused to be unavailable
+* The first got severely hurt during the same accident that took Kaizoku's parents, the engagement was cancelled due to the bad omen
+* The second got kicked by a runaway horse in the neck while taking a stroll with Kaizoku in the capital
+* The third was cursed as a statue for offending a god, the god says he'll be back in 50 years which is too far away
+* The forth ran away from his family after getting the news, he's apparently a famous captain now, either for or against the Realm, that's not too clear
+* The fifth and most recent prospect was a nice fellow but engaged already on condition he exalted which at this point was believed not to happen, on the eve of the deadline he did exalt
+The last thing she tried was to go to a matchmaker but they died from a heart attack, as Kaizoku was introducing herself a spider fell from the ceiling and scared the matchmaker.
 
 ## Significant NPCs
 <!DOCTYPE html>

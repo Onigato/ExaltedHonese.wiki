@@ -1,1 +1,126 @@
+Young magistrate with destiny in turmoil around her
+Jito of Hon
+
+## Description
 Kaizoku is a young adult woman, with red hair and grey eyes. She is fit from being an active person and her height is slightly above the average. She wears some makeup even when active, red eye shadow and black painted nail. She keeps her hair shoulder length except for a long strand at the back of her head.
+Kaizoku will normally wear usually darker neutral color such as black or a dark grey kimono as a base. When in more private or personal setting she will wear more flashy clothes that she picked from artisan in her Chitou. If she is facing or expecting trouble, she wears a suit of chain mail and for weapon she favors the Naginata, Daikyu and a set of matched Kanata and Wakizashi she will dual wield.
+
+## History
+### Childhood
+### Magistrate
+### Personal life
+
+## Significant NPCs
+<!DOCTYPE html>
+<html>
+<head>
+   <h3>Henchmen</h3>
+</head>
+<body>
+
+<table style="border:10px solid black" id="myTable">
+  <tr>
+    <td>Name</td>
+    <td>Role</td>
+    <td>Misc</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Soto the Demon</td>
+    <td>Bodyguard</td>
+    <td>M34</td>
+    <td>Originally her father's most trusted blade, Soto's commander and friend's death caused great sorrow with which he focused on making sure Kaizoku would be protected as long as he could wield a blade. His fanaticism earned him the moniker 'Demon' as did the few duels he fought on behalf of Kaizoku. Living as a soldier meant a fighting style focused on delivering quick death and no so much showmanship. Even while quick good with a blade herself, Kaizoku still keep him close to her wherever she goes.
+
+Soto makes a great physical statement that while Kaizoku is young, she means business.</td>
+  </tr>
+  <tr>
+    <td>Mara of House Keas</td>
+    <td>Commander</td>
+    <td>M21</td>
+    <td>Kaizoku's cousin from a distant branch of the family and her close friend growing up and her junior by a couple years, Mara now serves as Kaizoku's second in command. While Soto and Fulmine are peerless warrior, Mara is far above them in strategy from her time playing boardgame with Kaizoku as a kid. She is also a rider of great talent, a gift which has not helped her much while serving with Kaizoku yet.</td>
+  </tr>
+  <tr>
+    <td>Fulmine</td>
+    <td>Vanguard</td>
+    <td>F23</td>
+    <td>A girl who was training to be an aide to an exalted armorer who was kidnapped by Chigusa's agent. After being freed she fell into bad habits, knowing the girl's past, Kaizoku took her in and gave Fulmine the opportunity to be a productive member of society while still being a violent person. A prodigy with the spear, while Soto is Kaizoku's stoic blade who can stand his ground against a dozen enemy, Fulmine is Kaizoku's eternal vanguard and will run head first into thrice more men with a grin on her face.
+
+Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing material in her armor and likes using pyrotechnique to scare the opposition.</td>
+  </tr>
+</table>
+<head>
+   <h3>Retainer</h3>
+</head>
+<body>
+
+<table style="border:10px solid black" id="myTable">
+  <tr>
+    <td>Name</td>
+    <td>Role</td>
+    <td>Misc</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Houjou Noriteru</td>
+    <td>Steward</td>
+    <td>M39</td>
+    <td>Sees to Kaizoku's holding while she is away and the well running of her various asset.</td>
+  </tr>
+  <tr>
+    <td>Atagi Kane</td>
+    <td>Aide-de-camp</td>
+    <td>F17</td>
+    <td>Kaizoku played multiple board games with nobles and commoner alike in her household as a child. She took up Atagi as her aide de camp as she showed some cleverness that could make her a great asset if those skills are given room to grow.</td>
+  </tr>
+  <tr>
+    <td>Amano Kane</td>
+    <td>Cook</td>
+    <td>F35</td>
+    <td>One of the better cook in her household which Kaizoku appreciates the most, accompanies Kaizoku when she travels from place to place.</td>
+  </tr>
+  <tr>
+    <td>Korei</td>
+    <td>Servant</td>
+    <td>F20</td>
+    <td>A servant girl who grew up with Kaizuko on the family estate, she now serves Kaizoku as a handmaiden.</td>
+  </tr>
+  <tr>
+    <td>Taraka</td>
+    <td>Healer</td>
+    <td>F32</td>
+    <td>Her mother's field physician, she followed Kaizoku and hopes to help where she couldn't with Kaizoku's parent.</td>
+  </tr>
+</table>
+<head>
+   <h3>Others</h3>
+</head>
+<body>
+
+<table style="border:10px solid black" id="myTable">
+  <tr>
+    <td>Name</td>
+    <td>Role</td>
+    <td>Misc</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Raven Guard</td>
+    <td>Heavy Troops</td>
+    <td>Mag4</td>
+    <td>This unit is composed primarily of infantry, with supporting archers and some of the officers being mounted. Most of the member are from her parents' previous command but also include newer members recruited since. Kaizoku prefers having the most qualified soldiers under her control while greener recruit defend her holdings. As her house typically joins the military, she trust her extended member of her house to defend their holding if attacked and so does not fear taking them around with her.</td>
+  </tr>
+  <tr>
+    <td>Yuushoto Ako</td>
+    <td>Diplomat</td>
+    <td>M114</td>
+    <td>Wood aspected dragon blooded from Gen Yuushoto, Ako is acts as a diplomat to Lookshy and travels to allied realm. He started sponsoring Kaizoku after she was instrumental in saving his niece, Resplendent Eyes.</td>
+  </tr>
+  <tr>
+    <td>Resplendent Eyes</td>
+    <td>Student of Hon's University</td>
+    <td>F21</td>
+    <td>Non exalted Gen of house Yuushoto, resides with Kaizoku while studying at Hon's University. Born on the 19th Resplendent Air.</td>
+  </tr>
+</table>
+</body>
+</html>

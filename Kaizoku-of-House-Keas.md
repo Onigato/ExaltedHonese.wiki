@@ -15,9 +15,11 @@ Kaizoku is a young adult woman, with red hair and grey eyes. She is fit from bei
 Kaizoku will normally wear usually darker neutral color such as black or a dark grey kimono as a base. When in more private or personal setting she will wear more flashy clothes that she picked from artisan in her Chitou. If she is facing or expecting trouble, she wears a suit of chain mail and for weapon she favors the Naginata, Daikyu and a set of matched Kanata and Wakizashi she will dual wield.
 
 ## History
-### Childhood
+### Family
+Kaizoku grew up with both her parent being Jito who worked in the military of Hon and a brother about 10 years her elder.
 ### Magistrate
-### Personal life
+While everyone close to her was expecting the young girl to continue in both her parents' footstep in the amry, Kaizoku started studying instead to become a magistrate. Shortly after her parents died in a freak accident on their way to the capital. While the event was investigated, nothing came of it but Kaizoku insisted at fool play.
+### Kaizoku's Failed Love Life
 Kaizoku has been engaged to multiple people over the years who either needed to cancel the engagement or were caused to be unavailable
 * The first got severely hurt during the same accident that took Kaizoku's parents, the engagement was cancelled due to the bad omen
 * The second got kicked by a runaway horse in the neck while taking a stroll with Kaizoku in the capital
@@ -125,6 +127,18 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Heavy Troops</td>
     <td>Mag4</td>
     <td>This unit is composed primarily of infantry, with supporting archers and some of the officers being mounted. Most of the member are from her parents' previous command but also include newer members recruited since. Kaizoku prefers having the most qualified soldiers under her control while greener recruit defend her holdings. As her house typically joins the military, she trust her extended member of her house to defend their holding if attacked and so does not fear taking them around with her.</td>
+  </tr>
+  <tr>
+    <td>Kegan Caras</td>
+    <td>Retired Captain</td>
+    <td>31M</td>
+    <td>Kaizoku's brother, who inherited their father's holding directly.</td>
+  </tr>
+  <tr>
+    <td>Grand Ma Kaizoku</td>
+    <td>Retired Captain</td>
+    <td>77F</td>
+    <td>Kaizoku's closest alive relative after her brother. Now spends most of her days spying on her grand children and their children, or lack of children.</td>
   </tr>
   <tr>
     <td>Yuushoto Ako</td>

@@ -1,0 +1,1 @@
+Brother of [Kaizoku](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas)

@@ -129,7 +129,7 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>This unit is composed primarily of infantry, with supporting archers and some of the officers being mounted. Most of the member are from her parents' previous command but also include newer members recruited since. Kaizoku prefers having the most qualified soldiers under her control while greener recruit defend her holdings. As her house typically joins the military, she trust her extended member of her house to defend their holding if attacked and so does not fear taking them around with her.</td>
   </tr>
   <tr>
-    <td>Kegan Caras</td>
+    <td>[Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)</td>
     <td>Retired Captain</td>
     <td>31M</td>
     <td>Kaizoku's brother, who inherited their father's holding directly.</td>

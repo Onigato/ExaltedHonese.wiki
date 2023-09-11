@@ -6,5 +6,9 @@ Meet the cast
 * Serus Valko
 * Wei Da
 
+[Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
+* Story 1
+* Story 2
+
 And see the world
 * [Creation](https://github.com/Onigato/ExaltedHonese/wiki/Creation)

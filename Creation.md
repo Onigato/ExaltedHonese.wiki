@@ -7,3 +7,5 @@ Something something Creation = world
 * Nexus
 * Marukan Alliance
 * Thorn
+* [The Guild](https://github.com/Onigato/ExaltedHonese/wiki/The-Guild)
+* Haslanti League

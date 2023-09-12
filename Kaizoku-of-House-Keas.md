@@ -7,27 +7,27 @@
 </body>
 </html>
 
-Young magistrate with destiny in turmoil around her
+A young magistrate with destiny in turmoil around her
 Jito of Hon
 
 ## Description
-Kaizoku is a young adult woman, with red hair and grey eyes. She is fit from being an active person and her height is slightly above the average. She wears some makeup even when active, red eye shadow and black painted nail. She keeps her hair shoulder length except for a long strand at the back of her head.
-Kaizoku will normally wear usually darker neutral color such as black or a dark grey kimono as a base. When in more private or personal setting she will wear more flashy clothes that she picked from artisan in her Chitou. If she is facing or expecting trouble, she wears a suit of chain mail and for weapon she favors the Naginata, Daikyu and a set of matched Kanata and Wakizashi she will dual wield.
+Kaizoku is a young adult woman, with red hair and grey eyes. She is fit from being an active person and her height is slightly above the average. She wears some makeup even when active, red eye shadow, and black painted nails. She keeps her hair shoulder length except for a long strand at the back of her head.
+Kaizoku will normally wear usually darker neutral color such as black or a dark grey kimono as a base. When in a more private or personal setting she will wear more flashy clothes that she picked from artisans in her Chitou. If she is facing or expecting trouble, she wears a suit of chain mail, and for weapons, she favors the Naginata, Daikyu, and a set of matched Kanata and Wakizashi she will dual wield.
 
 ## History
 ### Family
-Kaizoku grew up with both her parent being Jito who worked in the military of Hon and a brother about 10 years her elder.
+Kaizoku grew up with both her parent as Jito who worked in the military of Hon and a brother approximately 10 years her elder.
 ### Magistrate
-While everyone close to her was expecting the young girl to continue in both her parents' footstep in the amry, Kaizoku started studying instead to become a magistrate. Shortly after her parents died in a freak accident on their way to the capital. While the event was investigated, nothing came of it but Kaizoku insisted at fool play.
+While everyone close to her was expecting the young girl to continue in both her parents' footsteps in the army, Kaizoku started studying instead to become a magistrate. Shortly after her parents died in a freak accident on their way to the capital. While the event was investigated, nothing came of it but Kaizoku insisted on fool play.
 ### Kaizoku's Failed Love Life
 Kaizoku has been engaged to multiple people over the years who either needed to cancel the engagement or were caused to be unavailable
-* The first got severely hurt during the same accident that took Kaizoku's parents, the engagement was cancelled due to the bad omen
+* The first got severely hurt during the same accident that took Kaizoku's parents, the engagement was canceled due to the bad omen
 * The second got kicked by a runaway horse in the neck while taking a stroll with Kaizoku in the capital
 * The third was cursed as a statue for offending a god, the god says he'll be back in 50 years which is too far away
-* The forth ran away from his family after getting the news, he's apparently a famous captain now, either for or against the Realm, that's not too clear
-* The fifth and most recent prospect was a nice fellow but engaged already on condition he exalted which at this point was believed not to happen, on the eve of the deadline he did exalt
+* The fourth ran away from his family after getting the news, he's apparently a famous captain now, either for or against the Realm, that's not too clear
+* The fifth and most recent prospect was a nice fellow but engaged already on condition he exalted which at this point was believed not to happen, On the eve of the deadline he did exalt
 
-The last thing she tried was to go to a matchmaker but they died from a heart attack, as Kaizoku was introducing herself a spider fell from the ceiling and scared the matchmaker.
+The last thing she tried was to go to a matchmaker. However, they died from a heart attack as Kaizoku was introducing herself a spider fell from the ceiling and scared the matchmaker.
 
 ## Significant NPCs
 <!DOCTYPE html>
@@ -48,7 +48,7 @@ The last thing she tried was to go to a matchmaker but they died from a heart at
     <td>Soto the Demon</td>
     <td>Bodyguard</td>
     <td>M34</td>
-    <td>Originally her father's most trusted blade, Soto's commander and friend's death caused great sorrow with which he focused on making sure Kaizoku would be protected as long as he could wield a blade. His fanaticism earned him the moniker 'Demon' as did the few duels he fought on behalf of Kaizoku. Living as a soldier meant a fighting style focused on delivering quick death and no so much showmanship. Even while quick good with a blade herself, Kaizoku still keep him close to her wherever she goes.
+    <td>Originally her father's most trusted blade, Soto's commander and friend's death caused great sorrow with which he focused on making sure Kaizoku would be protected as long as he could wield a blade. His fanaticism earned him the moniker 'Demon' as did the few duels he fought on behalf of Kaizoku. Living as a soldier meant a fighting style focused on delivering quick death and not so much showmanship. Even while quick and good with a blade herself, Kaizoku still keeps him close to her wherever she goes.
 
 Soto makes a great physical statement that while Kaizoku is young, she means business.</td>
   </tr>
@@ -56,15 +56,15 @@ Soto makes a great physical statement that while Kaizoku is young, she means bus
     <td>Mara of House Keas</td>
     <td>Commander</td>
     <td>M21</td>
-    <td>Kaizoku's cousin from a distant branch of the family and her close friend growing up and her junior by a couple years, Mara now serves as Kaizoku's second in command. While Soto and Fulmine are peerless warrior, Mara is far above them in strategy from her time playing boardgame with Kaizoku as a kid. She is also a rider of great talent, a gift which has not helped her much while serving with Kaizoku yet.</td>
+    <td>Kaizoku's cousin from a distant branch of the family and her close friend growing up and her junior by a couple of years, Mara now serves as Kaizoku's second in command. While Soto and Fulmine are peerless warriors, Mara is far above them in strategy from her time playing boardgame with Kaizoku as a kid. She is also a rider of great talent, a gift which has not helped her much while serving with Kaizoku yet.</td>
   </tr>
   <tr>
     <td>Fulmine</td>
     <td>Vanguard</td>
     <td>F23</td>
-    <td>A girl who was training to be an aide to an exalted armorer who was kidnapped by Chigusa's agent. After being freed she fell into bad habits, knowing the girl's past, Kaizoku took her in and gave Fulmine the opportunity to be a productive member of society while still being a violent person. A prodigy with the spear, while Soto is Kaizoku's stoic blade who can stand his ground against a dozen enemy, Fulmine is Kaizoku's eternal vanguard and will run head first into thrice more men with a grin on her face.
+    <td>A girl who was training to be an aide to an exalted armorer who was kidnapped by Chigusa's agent. After being freed she fell into bad habits, Knowing the girl's past, Kaizoku took her in and gave Fulmine the opportunity to be a productive member of society while still being a violent person. A prodigy with the spear, while Soto is Kaizoku's stoic blade who can stand his ground against a dozen enemies, Fulmine is Kaizoku's eternal vanguard and will run head first into thrice more men with a grin on her face.
 
-Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing material in her armor and likes using pyrotechnique to scare the opposition.</td>
+Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing material in her armor and likes using pyrotechnics to scare the opposition.</td>
   </tr>
 </table>
 <head>
@@ -83,19 +83,19 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Houjou Noriteru</td>
     <td>Steward</td>
     <td>M39</td>
-    <td>Sees to Kaizoku's holding while she is away and the well running of her various asset.</td>
+    <td>Stewards Kaizoku's holdings while she is away and the well-running of her various assets.</td>
   </tr>
   <tr>
     <td>Atagi Kane</td>
     <td>Aide-de-camp</td>
     <td>F17</td>
-    <td>Kaizoku played multiple board games with nobles and commoner alike in her household as a child. She took up Atagi as her aide de camp as she showed some cleverness that could make her a great asset if those skills are given room to grow.</td>
+    <td>Kaizoku played multiple board games with nobles and commoners alike in her household as a child. She took up Atagi as her aide de camp as she showed some cleverness that could make her a great asset if those skills are given room to grow.</td>
   </tr>
   <tr>
     <td>Amano Kane</td>
     <td>Cook</td>
     <td>F35</td>
-    <td>One of the better cook in her household which Kaizoku appreciates the most, accompanies Kaizoku when she travels from place to place.</td>
+    <td>One of the better cooks in her household which Kaizoku appreciates the most, accompanies Kaizoku when she travels from place to place.</td>
   </tr>
   <tr>
     <td>Korei</td>
@@ -107,7 +107,7 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Taraka</td>
     <td>Healer</td>
     <td>F32</td>
-    <td>Her mother's field physician, she followed Kaizoku and hopes to help where she couldn't with Kaizoku's parent.</td>
+    <td>Her mother's field physician, she followed Kaizoku and hopes to help where she couldn't with Kaizoku's parents.</td>
   </tr>
 </table>
 <head>
@@ -126,10 +126,11 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Raven Guard</td>
     <td>Heavy Troops</td>
     <td>Mag4</td>
-    <td>This unit is composed primarily of infantry, with supporting archers and some of the officers being mounted. Most of the member are from her parents' previous command but also include newer members recruited since. Kaizoku prefers having the most qualified soldiers under her control while greener recruit defend her holdings. As her house typically joins the military, she trust her extended member of her house to defend their holding if attacked and so does not fear taking them around with her.</td>
+    <td>This unit is composed primarily of infantry, with supporting archers and some of the officers being mounted. Most of the members are from her parents' previous command but also include newer members recruited since. Kaizoku prefers having the most qualified soldiers under her control while greener recruits defend her holdings. As her house typically joins the military, she trusts the extended member of her house to defend their holding if attacked and so does not fear taking them around with her.</td>
   </tr>
   <tr>
-    <td>Kegan Caras</td>
+    <td>
+<p><a href="https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras">Kegan Caras</a></p> </td>
     <td>Jito</td>
     <td>31M</td>
     <td>Kaizoku's brother, who inherited their father's holding directly.</td>
@@ -138,19 +139,19 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Grand Ma Kaizoku</td>
     <td>Retired Captain</td>
     <td>77F</td>
-    <td>Kaizoku's closest alive relative after her brother. Now spends most of her days spying on her grand children and their children, or lack of children.</td>
+    <td>Kaizoku's closest alive relative after her brother. Now spends most of her days spying on her grandchildren and their children, or lack of children.</td>
   </tr>
   <tr>
     <td>Yuushoto Ako</td>
     <td>Diplomat</td>
     <td>M114</td>
-    <td>Wood aspected dragon blooded from Gen Yuushoto, Ako is acts as a diplomat to Lookshy and travels to allied realm. He started sponsoring Kaizoku after she was instrumental in saving his niece, Resplendent Eyes.</td>
+    <td> Wood-aspected dragon blooded from Gen Yuushoto, Ako acts as a diplomat to Lookshy and travels to the allied realm. He started sponsoring Kaizoku after she was instrumental in saving his niece, Resplendent Eyes.</td>
   </tr>
   <tr>
     <td>Resplendent Eyes</td>
     <td>Student of Hon's University</td>
     <td>F21</td>
-    <td>Non exalted Gen of house Yuushoto, resides with Kaizoku while studying at Hon's University. Born on the 19th Resplendent Air.</td>
+    <td> Nonexalted Gen of house Yuushoto resides with Kaizoku while studying at Hon's University. Born on the 19th Resplendent Air.</td>
   </tr>
 </table>
 </body>

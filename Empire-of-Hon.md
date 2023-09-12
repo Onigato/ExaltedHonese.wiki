@@ -1,4 +1,4 @@
-The place we started at, control by the emperor of Hon and managed by its champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid)
+The place we started at, control by the emperor of Hon and managed by its champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid).
 
 # Magistracy
 ## Shigeo Gouru
@@ -8,6 +8,18 @@ Assigned Kaizoku to investigate the mysterious incident at Sadira's Veiled House
 
 ## Gangkou Zhuren
 Harbor mistress of Honsunai on Sunsday, Moonsday, Marsday, and Saturnsday, and sits Justice (adjudicator/judge) most Venusdays.
+
+# Temples
+## Saturn
+### High Priestess Kordito
+Her grand daughter who works as a lunch lady for the magistracy was traumatized when seeing the Shadow Walker.
+## Immaculate Order
+### Nu Yuan Zhang
+Abbot of the local Immaculate monastery, provided 3 Dragon Blooded monk who helped the party assault the sanctum of a dead god in [Story 1](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-1---an-assassin-at-a-veiled-house) in exchange for [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid).
+
+# Other people
+## Philip Jens
+Sorcerer who sent the party to the Sanctum of a dead god during [Story 1](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-1---an-assassin-at-a-veiled-house)
 
 # District
 ## Honsunai

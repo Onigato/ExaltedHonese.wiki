@@ -1,4 +1,4 @@
-The place we started at, control by the emperor of Hon and managed by its champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid).
+The place we started at, control by Emperor Hon Jianhu, the Eighth of his name, King of the Western shores, Guardian of the Eastern marches. It's greatest champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid) helps to manage most of it.
 
 # Magistracy
 ## Shigeo Gouru

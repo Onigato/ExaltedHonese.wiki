@@ -86,13 +86,13 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Stewards Kaizoku's holdings while she is away and the well-running of her various assets.</td>
   </tr>
   <tr>
-    <td>Atagi Kane</td>
+    <td>Kane Atagi</td>
     <td>Aide-de-camp</td>
     <td>F17</td>
     <td>Kaizoku played multiple board games with nobles and commoners alike in her household as a child. She took up Atagi as her aide de camp as she showed some cleverness that could make her a great asset if those skills are given room to grow.</td>
   </tr>
   <tr>
-    <td>Amano Kane</td>
+    <td>Kane Amano</td>
     <td>Cook</td>
     <td>F35</td>
     <td>One of the better cooks in her household which Kaizoku appreciates the most, accompanies Kaizoku when she travels from place to place.</td>

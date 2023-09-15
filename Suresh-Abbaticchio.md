@@ -28,7 +28,7 @@ A Solar of the Dawn caste from the first age.
   <tr>
     <td>Leilah Savage</td>
     <td>Twilight</td>
-    <td>Under the Library of Hon</td>
+    <td>Unknown, presumed under the Library of Honsunai</td>
     <td>Xun Lê</td>
   </tr>
   <tr>

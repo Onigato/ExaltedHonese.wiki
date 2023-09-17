@@ -8,7 +8,8 @@
 </html>
 
 A young magistrate with destiny in turmoil around her
-Jito of Hon
+
+Jito of Hon, Kaizoku of House Keas is a magistrate who is from the landed nobility in an empire from the Scavenger land.
 
 ## Description
 Kaizoku is a young adult woman, with red hair and grey eyes. She is fit from being an active person and her height is slightly above the average. She wears some makeup even when active, red eye shadow, and black painted nails. She keeps her hair shoulder length except for a long strand at the back of her head.

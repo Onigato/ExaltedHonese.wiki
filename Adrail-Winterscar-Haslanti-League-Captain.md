@@ -83,8 +83,9 @@ The Crew of the Hailstorm:
 <html>
 <head>
   <h2>Experience Buys</h2>
-  ###|On Ascending Wood 24 year 768. Adrail had accrued 44 Total Points of Experience his unspent XP at this point was 40| 
 </head>
+  ###|On Ascending Wood 24 year 768. Adrail had accrued 44 Total Points of Experience his unspent XP at this point was 40| 
+
 <body>
 
 <table style="border:20px solid black" id="myTable2">

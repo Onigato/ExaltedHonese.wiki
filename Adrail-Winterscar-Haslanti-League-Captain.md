@@ -13,14 +13,12 @@ He has similar features to those of Deshan and other Northerners. His hair is bl
 
 He is the current Captain of the Hailstorm a class 2 Airship under the direction of the Haslanti League based out of Iceholm. He works for the Profitable man called Rimebeard, former captain of the Hailstorm. He is trying to bring prosperity to his captain and the league in hopes he will be made a Profitable Man himself someday. He and his crew are on a mission to deliver their cargo to Hon as part of a diplomatic envoy trying to establish trade relations with the Honesse Empire. Their cargo is a diplomat, their retainers and assistants. He also has machinations of his own design to develop new materials for the construction of his own fleet of Airships to transport goods across the League.
 
-The Crew of the Hailstorm:
-<!DOCTYPE html>
 <html>
 <head>
-   <h2>Crew Members</h2>
+   <h2>The Crew of the Hailstorm</h2>
 </head>
 <body>
-
+**Crew Members**
 <table style="border:10px solid black" id="myTable">
   <tr>
     <td>Name</td>
@@ -85,7 +83,7 @@ The Crew of the Hailstorm:
   <h2>Experience Buys</h2>
 </head>
 <subhead>
-  ###|On Ascending Wood 24 year 768. Adrail had accrued 44 Total Points of Experience his unspent XP at this point was 40| 
+<p>**|On Ascending Wood 24 year 768. Adrail had accrued 44 Total Points of Experience his unspent XP at this point was 40| **</p>
 </subhead>
 <body>
 

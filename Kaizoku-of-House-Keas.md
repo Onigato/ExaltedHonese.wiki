@@ -157,3 +157,8 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
 </table>
 </body>
 </html>
+
+# Personal life
+## Favorite
+### Food
+Kaizoku's favorite food is poppy seed cake, followed by chocolate cheese cake.

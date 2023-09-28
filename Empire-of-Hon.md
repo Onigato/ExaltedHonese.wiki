@@ -1,4 +1,11 @@
-The place we started at, control by Emperor Hon Jianhu, the Eighth of his name, King of the Western shores, Guardian of the Eastern marches. It's greatest champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid) helps to manage most of it.
+The place we started at, control by [Emperor Hon Jianhu, the Eighth of his name, King of the Western shores, Guardian of the Eastern marches](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu). It's greatest champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid) helps to manage most of it.
+
+# Nobility
+## Daimyo
+## Taimyo
+## Jito
+### Mófǎ Shǐyòng
+Son of a Jito from the southern region, total dumb dumb of a courtier. Trading with Thorn and seems to be linked with the assassins.
 
 # Magistracy
 ## Shigeo Gouru

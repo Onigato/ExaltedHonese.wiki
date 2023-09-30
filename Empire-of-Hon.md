@@ -14,6 +14,9 @@ Other hair for both sexes receive either no trimming or very light one.
 Son of a Jito from the southern region, total dumb dumb of a courtier. Trading with Thorn and seems to be linked with the assassins.
 
 # Magistracy
+## Fujiwase Ayuka
+Bureaucratic Magistrate, female, took care of the investigation on Mófǎ Shǐyòng and fae drained slave from the convoy of Guild Factor Lucy Nurcam.
+
 ## Shigeo Gouru
 Has been on one Honsunai beat or another for over fifteen years, and seldom gets assigned to "provincial work", which is all to the good because he's damned good at what he does in the city.
 Currently the Magistrate of the Sixth Watch (the particular area that covers Sadira's Veiled Houses, and while he's not exactly happy to have what is to all intents and purposes an opium den on his beat, she maintains all the correct licenses and follows regulations about the consumption of narcotics. 

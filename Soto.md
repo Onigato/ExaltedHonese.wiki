@@ -1,3 +1,5 @@
+![](https://64.media.tumblr.com/9e7d413536d7b54ab0f0b5a4d1552d1c/714675bf5af14f23-0e/s640x960/efb6e88fda486d1430d9d7a74a7e19a62936301f.jpg)
+
 Originally her father's most trusted blade, Soto's commander and friend's death caused great sorrow with which he focused on making sure Kaizoku would be protected as long as he could wield a blade. His fanaticism earned him the moniker 'Demon' as did the few duels he fought on behalf of Kaizoku. Living as a soldier meant a fighting style focused on delivering quick death and no so much showmanship. Even while quick good with a blade herself, Kaizoku still keep him close to her wherever she goes.
 
 Soto makes a great physical statement that while Kaizoku is young, she means business.

@@ -19,7 +19,7 @@ Concept:	Magic blade wanna be
 Motivation:     Become the greatest warrior in the land
 Intimacies:	    
 
-Theme Song:     All out Attack - https://www.youtube.com/watch?v=OCHrZ_HPXy0
+Theme Song:     Hyakkaryouran - https://www.youtube.com/watch?v=KYF1lCXNPPM
 
 
 32/32

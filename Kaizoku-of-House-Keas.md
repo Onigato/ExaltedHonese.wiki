@@ -46,7 +46,8 @@ The last thing she tried was to go to a matchmaker. However, they died from a he
     <td>Description</td>
   </tr>
   <tr>
-    <td>Soto the Demon</td>
+    <td>
+<p><a href="https://github.com/Onigato/ExaltedHonese/wiki/Soto">Soto the Demon</a></p> </td>
     <td>Bodyguard</td>
     <td>M34</td>
     <td>Originally her father's most trusted blade, Soto's commander and friend's death caused great sorrow with which he focused on making sure Kaizoku would be protected as long as he could wield a blade. His fanaticism earned him the moniker 'Demon' as did the few duels he fought on behalf of Kaizoku. Living as a soldier meant a fighting style focused on delivering quick death and not so much showmanship. Even while quick and good with a blade herself, Kaizoku still keeps him close to her wherever she goes.
@@ -54,13 +55,15 @@ The last thing she tried was to go to a matchmaker. However, they died from a he
 Soto makes a great physical statement that while Kaizoku is young, she means business.</td>
   </tr>
   <tr>
-    <td>Mara of House Keas</td>
+    <td>
+<p><a href="https://github.com/Onigato/ExaltedHonese/wiki/Mara-of-House-Keas">Mara of House Keas</a></p> </td>
     <td>Commander</td>
     <td>M21</td>
     <td>Kaizoku's cousin from a distant branch of the family and her close friend growing up and her junior by a couple of years, Mara now serves as Kaizoku's second in command. While Soto and Fulmine are peerless warriors, Mara is far above them in strategy from her time playing boardgame with Kaizoku as a kid. She is also a rider of great talent, a gift which has not helped her much while serving with Kaizoku yet.</td>
   </tr>
   <tr>
-    <td>Fulmine</td>
+    <td>
+<p><a href="https://github.com/Onigato/ExaltedHonese/wiki/Fulmine">Fulmine</a></p> </td>
     <td>Vanguard</td>
     <td>F23</td>
     <td>A girl who was training to be an aide to an exalted armorer who was kidnapped by Chigusa's agent. After being freed she fell into bad habits, Knowing the girl's past, Kaizoku took her in and gave Fulmine the opportunity to be a productive member of society while still being a violent person. A prodigy with the spear, while Soto is Kaizoku's stoic blade who can stand his ground against a dozen enemies, Fulmine is Kaizoku's eternal vanguard and will run head first into thrice more men with a grin on her face.

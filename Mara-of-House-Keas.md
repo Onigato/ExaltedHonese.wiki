@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/Onigato/ExaltedHonese/main/KaizokuHenchmanXMons.png)
+
 Kaizoku's cousin from a distant branch of the family and her close friend growing up and her junior by a couple years, Mara now serves as Kaizoku's second in command. While Soto and Fulmine are peerless warrior, Mara is far above them in strategy from her time playing boardgame with Kaizoku as a kid. She is also a rider of great talent, a gift which has not helped her much while serving with Kaizoku yet.
 
 

@@ -155,7 +155,7 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Resplendent Eyes</td>
     <td>Student of Hon's University</td>
     <td>F21</td>
-    <td> Nonexalted Gen of house Yuushoto resides with Kaizoku while studying at Hon's University. Born on the 19th Resplendent Air.</td>
+    <td> Nonexalted Gen of house Yuushoto resides with Kaizoku while studying at Hon's University, specialising in Occult matters. Born on the 19th Resplendent Air.</td>
   </tr>
 </table>
 </body>

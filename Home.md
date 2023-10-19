@@ -13,4 +13,4 @@ Meet the cast
 And see the world
 * [Creation](https://github.com/Onigato/ExaltedHonese/wiki/Creation)
 
-[Homebrew and houserules](https://github.com/Onigato/ExaltedHonese/wiki/Homebrew)
+[Homebrew](https://github.com/Onigato/ExaltedHonese/wiki/Homebrew) and [House Rules](https://github.com/Onigato/ExaltedHonese/wiki/House-Rules)

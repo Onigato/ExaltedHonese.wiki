@@ -5,9 +5,7 @@
 The most trained craft is trained as normal. Other Crafts need half xp rounded up and take half the training time.
 
 # Background
-Background xp -> Need to buy+train them
-Ah, errata. Method 1, with added that you "Train" them just like an Attribute or Ability. I allow for the "use counts as training time" variant, so if you are using a stat since last bump, it can count towards training time, if logically enough usage has occured.
-4th/5th dot cost not doubled with XP, only bonus point
+Background and merits can be trained and then purchase at a cost of 3xp per dots. That training can also apply to relevant Attributes or Abilities such as melee and war when training with new Soldiers for the Command background.
 
 ## Influence
 Influence doesn't work in the way RAW work. It's too damned silly. Instead your Influence is going to have a range, and the narrower the range the better it works within that range. It also works a little bit like Contacts, primary range and lower influence in a larger range.

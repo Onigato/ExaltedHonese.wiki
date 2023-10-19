@@ -25,6 +25,9 @@ Assigned Kaizoku to investigate the mysterious incident at Sadira's Veiled House
 ## Gangkou Zhuren
 Harbor mistress of Honsunai on Sunsday, Moonsday, Marsday, and Saturnsday, and sits Justice (adjudicator/judge) most Venusdays.
 
+## Hibusa Rimoku
+H.R. is what everyone calls Hibusa Rimoku, the person in charge of filing intra-office sexual relations forms. In triplicate.
+
 # Temples
 ## Saturn
 ### High Priestess Kordito

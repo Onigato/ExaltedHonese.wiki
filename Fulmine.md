@@ -22,8 +22,8 @@ Intimacies:
 Theme Song:     Hyakkaryouran - https://www.youtube.com/watch?v=KYF1lCXNPPM
 
 
-32/32
-21+11(max15) / 4 Attribute - 2 Ability - 4 Speciality - 3 Background - 14 Merit - 5 Thaumaturgy
+28/28
+21+7(max15) / 4 Attribute - 2 Ability - 4 Speciality - 1 Background - 12 Merit - 5 Thaumaturgy
 
 
 + Strength	3	Charisma	2	Perception	2
@@ -84,7 +84,6 @@ Motes:
 
 Backgrounds:    5/5+3
 + Esoteric Knowledge 1 - From time before the imprisonment, she was training to be an exalted crafter's aide
-+ Library 2 - Your character’s collection includes a number of advanced tomes, including obscure (and possibly illegal) texts pertaining to magic. Add one die to Lore and Occult rolls when the character has time to research.
 + Patron 2 — An employer or simply a guardian who aids you in exchange for services rendered. (Kaizoku)
 + Resources 3 - From salary
 
@@ -93,16 +92,10 @@ Flaws:
 + Deficiency 2
 Twisted Sense - Hears music based on what's happening around her
 
-+ Deformity 4
-Creature of Darkness - Became tainted from the experiment of Chigusa
-
 + Major Oath 5
 Never ever backdown from a good fight.
 
 Merits:
-+ Improved Join Battle 2 - Cost: 1–3 pts. - Availability: Anyone
-    Your character can smell an oncoming battle as easily as others might scent the smoke from a slow-building fire. Each point invested in this Merit adds a one-die bonus to the character’s Join Battle rolls.
-
 + Pain Tolerance - Cost: 3 pts., 5 pts. or 7 pts. - Availability: Anyone (very common among Lunars, as well as ghosts and Abyssals with corpse-like flesh)
     The character is remarkably resistant to the debilitating effects of injury. She still suffers from the existence of such injuries, but in terms of the dice penalties associated with lost health levels, she simply doesn’t notice pain. With the three-point version of this Merit, the character treats her -1 health levels as being -0 health levels, ignoring all wound penalties before the -2 level. With the five-point version, the character also treats her -2 levels as being -0 levels, ignoring all wound penalties before -4. With the seven-point version, she ignores all wound penalties and can continue to function normally until her last Dying level is filled in.
     Although clearly beneficial, this Merit also has certain drawbacks, as the character’s preternatural toughness impairs her sense of touch. With the three-point version, the difficulty of all touch-based Perception rolls increases by one. With the five-point version, the difficulty of such rolls increases by two. Finally, with the seven-point version, the character feels nothing through touch and automatically fails all Perception rolls to do so. This Merit does not stack with supernatural effects that negate wound penalties. Only the most powerful applicable effect applies.
@@ -143,8 +136,8 @@ Exceptional Spear Bracing, 2H Reach Overwelhming
 + Parry         6       ([Dexterity + (Ability) + (the Defense of said weapon)]÷2) (-1 Defense)
 + Rate		3       (2 base, +1 exc)
 
-+Join Battle		6       (Wits + Awareness + 2)
-+Dodge DV		3       ([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
++Join Battle	4       (Wits + Awareness)
++Dodge DV	3       ([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
 +Dodge MDV	    
 +Parry MDV       
 

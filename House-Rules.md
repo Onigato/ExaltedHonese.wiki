@@ -12,6 +12,13 @@ Influence doesn't work in the way RAW work. It's too damned silly. Instead your 
 
 For instance Influence: Honsunai 3 means that you can always get a seat at a restaurant in Honsuani, but wouldn't be able to guarantee a seat in a restaurant in the southern cities. You'd be more likely to get one (you have +3 dice on "Influence" type rolls after all), but it's not as strong. Which is a really soft, situational thing, unfortunately, just like the Background in general.
 
+## Library
++ Library 1 is about 300 books, some of which are rare. 
++ Library 2 is roughly a thousand, a fair (but still single digit) percentage are rare.
++ Library 3 is 3k to 5k, still less than 10% rares, but that's a BIG number nevertheless.
++ Library 4, multi-story, with rolley ladders mounted into the walls, 15k to 20k books.
++ Library 5, wings. There are entire WINGS of the multi-story library, and bookcases you can get lost in. 100k books is not improbable.
+
 ## Manse
 Manse get 3 times their rating in build points instead of the usual 2 times rating.
 

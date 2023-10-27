@@ -68,16 +68,16 @@ Socialize       1
 
 
 
-Compassion		1
-Conviction		3
-Temperance		1
-Valor			4
+Compassion	1
+Conviction	3
+Temperance	1
+Valor		4
 
-Willpower		7
+Willpower	7
 
-Essence			1
+Essence		1
 Motes:  
---Personal		3/3
+--Personal	3/3
 --Peripheral	7/7 (must spend willpower oer scene to use)
 Committed:  
 
@@ -137,15 +137,15 @@ Exceptional Spear Bracing, 2H Reach Overwelhming
 --Parry         6       ([Dexterity + (Ability) + (the Defense of said weapon)]÷2) (-1 Defence)
 --Rate		3       (2 base, +1 exc)
 
-Join Battle		4       (Wits + Awareness)
-Dodge DV		3       ([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
+Join Battle	4       (Wits + Awareness)
+Dodge DV	3       ([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
 Dodge MDV	    
 Parry MDV       
 
-Soak:  		    Naked	Armor, Ex Reinforced Breastplate (+7B/+8L/-1m/1f)
-Bashing		    3		10      Stamina
-Lethal		    2		10      Stamina/2
-Aggravated	    0		8
+Soak:  		Naked	Armor, Ex Reinforced Breastplate (+7B/+8L/-1m/1f)
+Bashing		3	10      Stamina
+Lethal		2	10      Stamina/2
+Aggravated	0	8
 
 
 Health:

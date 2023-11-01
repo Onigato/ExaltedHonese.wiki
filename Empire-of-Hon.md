@@ -44,7 +44,8 @@ Sorcerer who sent the party to the Sanctum of a dead god during [Story 1](https:
 ## Honsunai
 ## 
 ### Chitou of House Keas
-Focused on textile and dyework, held by [Kaizoku Keas](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas)
+Focused on textile and dyework, held by [Kaizoku Keas](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas). The hold features a undeveloped demense at it's center in the [Black Shimmering Lake](https://github.com/Onigato/ExaltedHonese/wiki/Manses-of-Hon#the-core-of-the-black-shimmering-lake) in addition to it's about half other dozen minor demense of which 2 are known to be used as Sanctum.
+
 ## 
 ### Chitou of House Caras
 Focused on mining and metal work, held by [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)

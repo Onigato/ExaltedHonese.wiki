@@ -39,6 +39,8 @@ Abbot of the local Immaculate monastery, provided 3 Dragon Blooded monk who help
 # Other people
 ## Philip Jens
 Sorcerer who sent the party to the Sanctum of a dead god during [Story 1](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-1---an-assassin-at-a-veiled-house). Accompanied by a demon nurse.
+## Min-Su Mizuno
+Overseer of the Union of Sewer Workers and Sanitation Technicians, Wàipó Hahagata tried to match him with her grand-daughter Kaizoku but he was dumped for not believing the later about mutated alligators and turtles in the sewers of Honsunai.
 
 # District
 ## Honsunai

@@ -11,14 +11,24 @@ Wei da Is a young adult man, who is often found wearing elegant attire and fancy
 Wei Da is the only child for his parents() who works within the palace in the city.
 
 ## Past
-    
+### Age 9 
 Wei Da pulled a lot of pranks on people when he was very young by tricking them into bad situations, slipping random junk into their pockets
 and causing endless headaches for his parents. After years within the palace, Wei Da became bored and started venturing out at 9. Wei Da would
 escape the palace and his studies to go an wander the streets. He was more interested in the city than the books his parents tried to make him 
 read. Slipping away from his handlers he would change clothes and explore the city as a common urchin. 
 One day, when Wei Da was only a few weeks into leaving the palace, he met another kid named Yuxi (Yuu-xee) who was being chased by guards. Wei Da followed her after she managed to slip away and they found themselves alone. After talking about her experiences escaping a slaver smuggling ring, the two of them were found by guards and shackled. But while crossing a river, Yuxi pulled them off the bridge and they floated down the canal. After working together and nearly having Wei Da drown (Wei Da can't swim), Wei Da brought Yuxi to the palace. At first Wei Da's father had alot of questions for Yuxi, but after he understood the situation he went to the guild and confronted them and got Yuxi and her mother free from the slavers. Eventually Yuxi would work in the palace and become close to Wei Da.
-    After 4 years of exploring and fun, Wei Da and Yuxi would begin their petty life of crime. Yuxi acted as the mastermind and Wei Da was the face and hands, they worked together to begin swindling information and trinkets from people. During this time Wei Da adopted the persona of Foe Tal, a confident and smooth talking teenage vagabond who would work for profit. This persona allowed Wei Da to build up a reputation in the underworld. Yuxi in this time would develop her crafting and planning skills, able to create anything needed for the job, from forged documents to fake replacement of jewelry. From the ages of 13 to 18, Foe Tal and Yuxi became well known tricksters in hon.
-    However, things fell apart at the age of 18, when a high stakes plan on the guild went awry. Yuxi planned the heist of a heartstone in the possession of the guild. Wei Da, using forged documents and medical papers, began working in the guild as a masked middle manager named Kalzi. After a season's worth of prep, Foe Tal attempted to swap the heartstone with a fake during an inspection by Kalzi. However, Wei Da was ambushed and captured by his employer, Evrart. Evrart, a rotund and powerful individual who was always seemingly jovial, worked with Yuxi to double cross Wei Da for unknown reasons. Evrart, seeing the potential in Wei Da, promised to keep the incident hidden as long as Wei Da did him a favor or two from time to time. From then to the start of the campaign, Wei Da, worked on becoming an influencial powerbroker and figure in hon under the control of Evrart. During this time due to the betrayal of a close friend, Wei Da began losing his love of the city and became more closed off as a person. While working as Wei Da in these dangerous circles, he was given a bodyguard named Woe Bao to keep him safe.
+
+### Age 13
+
+After 4 years of exploring and fun, Wei Da and Yuxi would begin their petty life of crime. Yuxi acted as the mastermind and Wei Da was the face and hands, they worked together to begin swindling information and trinkets from people. During this time Wei Da adopted the persona of Foe Tal, a confident and smooth talking teenage vagabond who would work for profit. This persona allowed Wei Da to build up a reputation in the underworld. Yuxi in this time would develop her crafting and planning skills, able to create anything needed for the job, from forged documents to fake replacement of jewelry. From the ages of 13 to 18, Foe Tal and Yuxi became well known tricksters in hon.
+
+### Age 18
+
+Things fell apart at the age of 18, when a high stakes plan on the guild went awry. Yuxi planned the heist of a heartstone in the possession of the guild. Wei Da, using forged documents and medical papers, began working in the guild as a masked middle manager named Kalzi. After a season's worth of prep, Foe Tal attempted to swap the heartstone with a fake during an inspection by Kalzi. However, Wei Da was ambushed and captured by his employer, Evrart. Evrart, a rotund and powerful individual who was always seemingly jovial, worked with Yuxi to double cross Wei Da for unknown reasons. Evrart, seeing the potential in Wei Da, promised to keep the incident hidden as long as Wei Da did him a favor or two from time to time. 
+
+### 18 to Present
+
+From then to the start of the campaign, Wei Da, worked on becoming an influencial powerbroker and figure in hon under the control of Evrart. During this time due to the betrayal of a close friend, Wei Da began losing his love of the city and became more closed off as a person. While working as Wei Da in these dangerous circles, he was given a bodyguard named Woe Bao to keep him safe.
 
 # Fun Facts
 ## Wei Da

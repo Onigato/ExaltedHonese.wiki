@@ -4,7 +4,7 @@ Meet the cast
 * [Adrail](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain)
 * [Kaizoku](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas)
 * Serus Valko
-* Wei Da
+* [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
 
 [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1

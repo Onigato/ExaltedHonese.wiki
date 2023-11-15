@@ -8,4 +8,4 @@ First stuck in the grassland north of Hon, our heroes have made their way back t
 
 # Story 3 - The Arrest of Mófǎ Shǐyòng
 Start: Ascending Wood 28, Realm Year 768
-Summoned again by Diamond Orchid, the party is now tasked with arresting [Mófǎ Shǐyòng](https://github.com/Onigato/ExaltedHonese/wiki/Empire-of-Hon#m%C3%B3f%C7%8E-sh%C7%90y%C3%B2ng), by force if needed. It is quickly realised that if Mófǎ Shǐyòng is in his town house in Honsunai, he will be found behind hundreds of the undead.
+Summoned again by Diamond Orchid, the party is now tasked with arresting [Mófǎ Shǐyòng](https://github.com/Onigato/ExaltedHonese/wiki/Empire-of-Hon#m%C3%B3f%C7%8E-sh%C7%90y%C3%B2ng), by force if needed. It is quickly realised that if Mófǎ Shǐyòng is in his town house in Honsunai, he will be found behind hundreds of the undead. The man was not in his manor but the party did find the remains of multiple members of the Shǐyòng family. After recuperating a bit, the party braved the zombie filled sewer to arrive into the expensive warehouse of the Guild were the now discovered Abyssal Mófǎ Shǐyòng was found.

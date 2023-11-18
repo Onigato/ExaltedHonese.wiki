@@ -131,20 +131,20 @@ Exceptional Spear, 2H Reach
 
 Exceptional Spear Bracing, 2H Reach Overwelhming
 + Speed		5
-+ Acc		13      (Dexterity + Ability, +0 base, +1 exc)
-+ Damage	11L/2   (STR, +7L/2 base, +1 exc)
-+ Parry         6       ([Dexterity + (Ability) + (the Defense of said weapon)]÷2) (-1 Defense)
-+ Rate		3       (2 base, +1 exc)
++ Acc		13	(Dexterity + Ability, +0 base, +1 exc)
++ Damage	11L/2	(STR, +7L/2 base, +1 exc)
++ Parry		6	([Dexterity + (Ability) + (the Defense of said weapon)]÷2) (-1 Defense)
++ Rate		3	(2 base, +1 exc)
 
-+Join Battle	4       (Wits + Awareness)
-+Dodge DV	3       ([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
-+Dodge MDV	    
-+Parry MDV       
++ Join Battle	4	(Wits + Awareness)
++ Dodge DV	3	([Dexterity + Dodge (+ Essence, if Essence is rated at 2+)] ÷ 2)
++ Dodge MDV	    
++ Parry MDV       
 
-Soak:  		    Naked	Armor, Ex Reinforced Breastplate (+7B/+8L/-1m/1f)
-+Bashing	    3		10      Stamina
-+Lethal		    2		10      Stamina/2
-+Aggravated	    0		8
++ Soak:		Naked	Armor, Ex Reinforced Breastplate (+7B/+8L/-1m/1f)
++ Bashing	3	10	Stamina
++ Lethal	1	9	Stamina/2
++ Aggravated	0	8
 
 
 Health:

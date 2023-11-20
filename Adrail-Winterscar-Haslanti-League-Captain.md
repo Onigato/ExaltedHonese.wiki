@@ -167,7 +167,21 @@ Adrail has been taken in by the Prosperous Men of the League he wishes to grow h
     <td>+5</td>
     <td>40 XP</td>
   </tr>
+  <tr>
+    <td>AW 28</td>
+    <td>Gain</td>
+    <td>+12</td>
+    <td>52 XP</td>
+  </tr>
+  <tr>
+    <td>^RW 1</td>
+    <td>Gain</td>
+    <td>+8</td>
+    <td>^9 XP</td>
+  </tr>
 </table>
 <p> ** In-game date that the experience points were spent or accrued</p>
+<p> ^ Denotes Exaltation and expenditure of XP to create Base Build.
+Totals Reflect changes after Exaltation</p>
 </body>
 </html>

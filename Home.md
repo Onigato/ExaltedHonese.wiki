@@ -1,17 +1,19 @@
-Welcome to the ExaltedHonese wiki!
+# Welcome to the ExaltedHonese wiki!
 
-Meet the cast
+## Meet the cast
 * [Adrail](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain)
 * [Kaizoku](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas)
 * [Serus Valko](https://github.com/Onigato/ExaltedHonese/wiki/Serus-Valko)
 * [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
 
-[Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
+## [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1
 * Story 2
-* Story 3
+* [Story 3](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-3---the-arrest-of-m%C3%B3f%C7%8E-sh%C7%90y%C3%B2ng)
 
-And see the world
+## And see the world!
 * [Creation](https://github.com/Onigato/ExaltedHonese/wiki/Creation)
 
-[Homebrew](https://github.com/Onigato/ExaltedHonese/wiki/Homebrew) and [House Rules](https://github.com/Onigato/ExaltedHonese/wiki/House-Rules)
+## Unique to the game!
+* [Homebrew](https://github.com/Onigato/ExaltedHonese/wiki/Homebrew) and [House Rules](https://github.com/Onigato/ExaltedHonese/wiki/House-Rules)
+</body>

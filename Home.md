@@ -7,7 +7,7 @@
 * [Serus Valko](https://github.com/Onigato/ExaltedHonese/wiki/Serus-Valko)
 * [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
 ### (Exalted)
-* [Screeching North Winds](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
+* [Screeching Winds of the North](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
 ## [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1
 * Story 2

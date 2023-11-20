@@ -9,7 +9,7 @@ Meet the cast
 [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1
 * Story 2
-
+* Story 3
 And see the world
 * [Creation](https://github.com/Onigato/ExaltedHonese/wiki/Creation)
 

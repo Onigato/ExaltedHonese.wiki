@@ -7,7 +7,7 @@
 </body>
 </html>
 
-### Adrail Winterscar Captain of the Hailstorm
+<h1>Adrail Winterscar Captain of the Hailstorm</h1>
 
 He has similar features to those of Deshan and other Northerners. His hair is black but streaked with lines of silver. He stands about 5’10” tall and has weathered features. His most prominent feature is a scar that is visible from his collarbone that leads across his face and over his left eye. He is built sturdy and lithe like any good sailor would be he wears pants made of linen dyed dark gray along with a simple linen shirt. And a dark leather vest. He has a satchel made of strange foreign leather. He is fast and witty, with a whip he keeps tucked up under the back of his vest. He has a thick accent similar to that of a Victorian-era street thug. 
 
@@ -182,6 +182,16 @@ Adrail has been taken in by the Prosperous Men of the League he wishes to grow h
 </table>
 <p> ** In-game date that the experience points were spent or accrued</p>
 <p> ^ Denotes Exaltation and expenditure of XP to create Base Build.
-Totals Reflect changes after Exaltation</p>
+Totals Reflect Changes after Exaltation</p>
+
+<head>
+<h1> Screeching Winds of the North (Casteless Lunar Exalt)</h1>
+</head>
+<h2>Exaltation!</h2>
+Adrail along with his companions, Magistrate Kaizoku's forces, Glow Ming, and Wei Da's Bodyguard Woe Bow had infiltrated the hiding place of Mahotsukai (aka Mofa Shiyong) in the guild warehouse located at the river docks. The group entered the building through a tunnel leading from the sewers. they took a moment to plan and Serus had Climbed into the rafters. Adrail not being able to see in the dark but sensing the danger from the bolts causing the troops to die had decided to call the blaggard out. He yelled into the dark, "Mofa Shiyong you are a coward come out and face us like a man!" this infuriated the monster causing him to retort with, " How Dare You use that NAME!" and he sent a Cript Bolt hurtling at the party killing yet another troop member. The fiend had been attacking the magistrate's troops and had been picking them off one at a time with his Cript Bolt and his anima was causing them to reawaken as zombies the instant they died. Adrail chose not to allow any more individuals to become zombie slaves of this Anathema and chose to step away from the group as Magistrate Kaizoku had stepped around to protect her troops. He yelled out, "Mofa Shiyong! You are a weakling and a cull! You hide behind these zombies come and face us like a man! I will make it my life's mission to make it so the word Mofa becomes the word for a failure and weakling creation over! So that when people hear the words Mofa Shiyong they know your true worth!" This taunt worked and caused the Necromancer to fire his crypt bolt at Adrail as the spectral hands flew at the captain time slowed and the world went dark! 
+<h3>The Many-Faced Lady grants her blessing</h3>
+Adrail's vision returned he was in a liminal space. Before him in the soft glow of Moon Light stood a personage its features neither male nor female. It had a soft pleasing tone to its voice. I looked at Adrail and said, "Go my child. Accept my blessing and return home, seek the mothers. Defeat this foe and earn my pleasure!" at the end of their words the moonlight became brighter until it engulfed him and in his eye he saw a great eagle flying toward him. Adrail awoke from this dream state as the crypt bolt was about to strike him. His new instincts along with those of his former self blazed forth and he used Armor Forming Method to burst his chest piece and most of his clothing and his skin expanded and cracked like the shell of an egg hatching in an explosive fashion. He stood up and shook off the assault now empowered by the Lady of Mysteries and stood to face Mahotsukia. 
+
+
 </body>
 </html>

@@ -14,13 +14,11 @@ Serus has complete mastery of Melee weapons and a specialty in the straight swor
 
 Serus has made his way to Hon to investigate the perpetrators of a past betrayal and gain more experience against seasoned warriors. It did not take long for Serus’s risk-taking nature to get him in trouble, and his skills noticed. After killing a mysterious shadow assassin and procuring their cursed blade, it would be impossible not to be noticed.
 Serus has since been deputized by the Magistracy of Hon and tasked with investigating and stopping the outbreak of zombie attacks plaguing the city along with his motley crew of friends he found along the way…. 
-</body>
-</html>
-<html>
+
 <subhead>
 <h2>Early Life Backstory: Family Friends and Mentors</h2>
 </subhead>
-<body>
+
 Serus Valko was born in the fourth ring Lookshy, District of  Blades. His father (Tachi Yosuke) was a weapons merchant, and mother (Cayaer Valko) a bladesmith. Mother met father when she was searching for a new merchant to sell her swords. Mother was unable to convince any noteworthy merchants to carry her brand, as an unproven bladesmith. Until she met Tachi, who convinced her to open a new shop with himself. Together they forged a reputation of excellence for their blade-smithing and quality goods in lookshy. Both were mortals, but their crafts were renowned even by the dragon-blooded elite for their quality.
 
 Serus was forged by the blade. His earliest consciousness was shaped by the vibrations of hammer on steel. Cayaer had never ceased to create her works of art, even when Serus was moments away from birth. The first thing his awoken mind saw were vibrations in the dark. He could see the blades forming as his consciousness grew and awakened. As soon as the boy could walk, he was carrying a “sword” everywhere he went. He would often venture into the less savory parts of the fourth ring to find adventure. This is where he learned to gamble, and where he lost his first weapon in a wager.
@@ -36,9 +34,29 @@ The woman never moved from her perch on the sapling. After hours of attacking, t
 “Who are you?” Serus wheezed between breaths.
 “You will learn soon enough.”
 She lept up and almost seemed to fly away, gone as abruptly as she came.
+
+<subhead>
+<h2>Adult Background</h2>
+<h3>Vice, Obligation, Dark Secret</h3>
+<h3>Vice:</h3> Gambling, whether it be cash, goods, flesh, or his own blood, Serus can’t help but put everything on the line. He will bet on anything and everything, regardless of the risk or reward.
+
+<h3>Obligation (Blood Debt):</h3> 
+He had been contracted to guard a high-profile clients dignitary from the Empire of Hon, and the dignitary’s wife, on their journey from one side of Lookshy to the other. Normally the fact they were a protected class would be enough to drive away any nefarious deeds, but nothing could stop destiny. On this day, Serus would experience his greatest failure and shame. Assasins ambushed their convoy while traveling between rings. Serus managed to fight off the first few, mere mortals, not a great challenge for someone of Serus’s skill. He fought valiantly, slicing those first few would-be assassins, but they were numerous, and they had a dragon blood. Their dragon-blooded member was disguised as a mere foot soldier. They caught Serus unprepared. He was flung against a stone wall and knocked unconscious, breaking multiple bones. As he faded into dark, he watched as the dignitary was beheaded mere meters from him and the wife already slain in cold blood.  When Serus awoke, bloodied and broken, he was alone in the alley. No bodies, no blood. It was as if the attack never took place. The only evidence he had of the ambush were his injuries and a note pinned to his kimono.
+
+
+
+
+
+<h3>Dark Secret</h3>
+Serus had accrued a vast debt due to gambling. He was not aware of this, but the game of chance he was embroiled in was being fixed from the very start. He was doomed to lose, and set up to fail. His gambling debt from these losses were so large that the debtor began to threaten the lives of his family. This was no mere mortal, but a dragon-blooded crime lord. He made him an offer he couldn’t refuse. Serus had been hired as a bodyguard for a dignitary from the Empire of Hon. The crime lord had a vested interest in the diplomatic mission of the dignitary failing. In desperation, Serus accepted the lords demands. Serus was to feed info to a contact inside the crime lord's organization and provided information about their escort, where and when to find the Hon official's travel escort. Serus had been told they would only threaten the dignitary to force him to leave Lookshy, and no one need die. This was a lie. No one told Serus the ambush had much darker intent. An ambush was laid and both dignitary and wife were murdered in cold blood. Serus was knocked unconscious and when he awoke he was alone in a gutter. A note had been pinned to his collar. “Your debt is paid”. But a new debt was created. A blood debt. He had given his word to protect the ambassador and his spouse with his life, and he failed. He felt a great shame, but also a drive to not only redeem himself but destroy those responsible. He confided this debt to his master. Her words were fair, but cutting. He had failed, and she would no longer teach him the way of the sword until he paid his blood debt. 
+
+However, he could not reveal his culpability to anyone else. At least not at this junction. He would need to bide his time, keep silent, and prepare. The River Blade had given him an assignment: Leave Lookshy and seek experience. Gain knowledge of the workings of the world. Seek revenge, but also hone your blade and your mind. Only then will you be able to enact revenge and pay your blood debt. The River Blade provided him with reason and permission to leave the city, where he could find new ways to increase his skill and gain the knowledge necessary to plan his revenge. He packed light, his katana, his sword maintenance kit, some clothing, some travel gear, and all the coin he had. 
+
+</subhead> 
+<subhead>
+<h2>BATTLE OF MISHAKA THREE YEARS AGO:</h2>
+Rerus and Subo were not in the main battle, they were on periphery missions conducting guerilla-style warfare against the army of Thorns, slowing down the advance with quick hit-and-run tactics. 
+</subhead>
 </body>
 </html>
-
-<html>
- 
 

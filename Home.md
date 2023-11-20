@@ -1,11 +1,13 @@
 # Welcome to the ExaltedHonese wiki!
 
 ## Meet the cast
+### (Mortals)
 * [Adrail](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain)
 * [Kaizoku](https://github.com/Onigato/ExaltedHonese/wiki/Kaizoku-of-House-Keas)
 * [Serus Valko](https://github.com/Onigato/ExaltedHonese/wiki/Serus-Valko)
 * [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
-
+### (Exalted)
+* [Screeching North Winds](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
 ## [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1
 * Story 2

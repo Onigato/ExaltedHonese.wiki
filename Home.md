@@ -10,15 +10,15 @@
 * [Screeching Winds of the North](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
 ## (Supporting Characters)
 ### Honsunie
-* Emperor Hon Jianhu
-* Diamond Orchid
-* Kegan Caras
-* Fulmine
-* Soto
-* Mara of House Keas
+* [Emperor Hon Jianhu](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu)
+* [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid)
+* [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)
+* [Fulmine](https://github.com/Onigato/ExaltedHonese/wiki/Fulmine)
+* [Soto](https://github.com/Onigato/ExaltedHonese/wiki/Soto)
+* [Mara of House Keas](https://github.com/Onigato/ExaltedHonese/wiki/Mara-of-House-Keas)
 ### Haslanti League
 ### Other Exalted
-* Suresh Abbatichio
+* [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)
  
 # [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
 * Story 1

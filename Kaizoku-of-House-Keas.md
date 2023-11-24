@@ -153,7 +153,7 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td> Wood-aspected dragon blooded from Gen Yuushoto, Ako acts as a diplomat to Lookshy and travels to the allied realm. He started sponsoring Kaizoku after she was instrumental in saving his niece, Resplendent Eyes.</td>
   </tr>
   <tr>
-    <td>Resplendent Eyes</td>
+    <td><p><a href="https://github.com/Onigato/ExaltedHonese/wiki/Resplendent-Eyes">Resplendent Eyes</a></p></td>
     <td>Student of Hon's University</td>
     <td>F21</td>
     <td> Nonexalted Gen of house Yuushoto resides with Kaizoku while studying at Hon's University, specialising in Occult matters. Born on the 19th Resplendent Air.</td>

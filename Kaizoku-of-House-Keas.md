@@ -141,7 +141,7 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
     <td>Kaizoku's brother, who inherited their father's holding directly.</td>
   </tr>
   <tr>
-    <td>Grand Ma Kaizoku</td>
+    <td><p><a href="https://github.com/Onigato/ExaltedHonese/wiki/W%C3%A0ip%C3%B3-Hahagata">Wàipó Hahagata</a></p></td>
     <td>Retired Captain</td>
     <td>77F</td>
     <td>Kaizoku's closest alive relative after her brother. Now spends most of her days spying on her grandchildren and their children, or lack of children.</td>

@@ -1,3 +1,12 @@
+# Family
+Resplendent Eyes is a member of the Yuushoto Gen  of Lookshy
+## Direct
+Her parents are now both dead, her mother and father were exalted and died in the line of duty shortly after she was born in the same battle. She is the youngest of 6 siblings. Her eldest sister and one of her 4 brothers are exalted.
+## Expended
+Ako is one of the exalted, who serves Lookshy as a diplomat.
+
+***
+
 Name:           Yushoto Resplendent Eyes
 
 Archetype:      Savant

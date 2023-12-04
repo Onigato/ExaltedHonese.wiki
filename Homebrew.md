@@ -8,3 +8,23 @@
 * 5-Your workshops now include aides of great power than yourself, capable of Essence manipulation and Charm use. Essence (character + 1), All Crafts Mundane and Esoteric 5 + Specialties, Lore 5 + Specialties, Occult 5 + Specialties, Crafting Charms available.
 
 # Charm
+Mighty Training of the Sun's Legion
+Cost (+3m, 1wp); Mins: War 5, Essence 5;
+Type: Permanent
+Keyword: Merged: Scholarly Training of the Sun's Legion
+Duration: Permanent
+Prerequisite Charms: Legendary Warrior Curriculum
+
+The Lawgiver's legion must be both mighty of body and mind, and be so in short order. After spending a month using Tiger Warrior Training Technique on the same target, the Solar may evoke this charm to give the targeted group a bonus dot in any valid statistic from Tiger Warrior Training Technique. If the Solar has been training the legion for the entire season and used Mighty Training Legion for all three months, the target of the training also receives a number of bonus dots equal to (the Lawgiver's permanent Essence/2) if the Lawgiver spends an additional 10m and 1wp at the end of the training.
+The targeted group must train for a minimum of 2 periods of 5 hours per week instead of the normal requirement.
+
+This Charm is Merged with Scholarly Training of the Sun's Legion.
+
+Scholarly Training of the Sun's Legion
+Cost (+3m, 1wp); Mins: Lore 5, Essence 5;
+Type: Permanent
+Keyword: Merged: Mighty Training of the Sun's Legion
+Duration: Permanent
+Prerequisite Charms: Legendary Scholar Curriculum
+
+As Mighty Training of the Sun's Legion, except improves Harmonious Academic Methodology instead.

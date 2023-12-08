@@ -21,7 +21,7 @@
 * [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)
  
 # [Gaze on our stories](https://github.com/Onigato/ExaltedHonese/wiki/Stories)
-* Story 1
+* [Story 1](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-1---an-assassin-at-a-veiled-house)
 * [Story 2](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-2---an-epidemic-of-assassins)
 * [Story 3](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-3---the-arrest-of-m%C3%B3f%C7%8E-sh%C7%90y%C3%B2ng)
 

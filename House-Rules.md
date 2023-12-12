@@ -36,7 +36,7 @@ If lunar, avoid multi Huge mutations
 Onigato — Today at 10:35 PM
 Taking Huge two or three times on Warform is just... rude.
 
-## Half Caste Solars 
+##  Half Caste Solars 
 Onigato- Half Castes can Learn Solar Circle Sorcery they must meet the minimum requirement in order to do so.
 
 # General

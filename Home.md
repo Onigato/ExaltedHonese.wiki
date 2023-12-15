@@ -33,6 +33,7 @@
 * [Story 1](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-1---an-assassin-at-a-veiled-house)
 * [Story 2](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-2---an-epidemic-of-assassins)
 * [Story 3](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-3---the-arrest-of-m%C3%B3f%C7%8E-sh%C7%90y%C3%B2ng)
+* [Story 4](https://github.com/Onigato/ExaltedHonese/wiki/Stories#story-4---northward-and-nightward)
 
 # And see the world!
 * [Creation](https://github.com/Onigato/ExaltedHonese/wiki/Creation)

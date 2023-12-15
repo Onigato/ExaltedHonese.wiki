@@ -17,6 +17,15 @@
 * [Soto](https://github.com/Onigato/ExaltedHonese/wiki/Soto)
 * [Mara of House Keas](https://github.com/Onigato/ExaltedHonese/wiki/Mara-of-House-Keas)
 ### Haslanti League
+Wind Admiral Twenty-one Kestrals
+Fyrd Commander Bjorn Vorijinson
+Ice Squadron Commander Blue Dragonfish
+Grandmother Keen Eyed Snowcat
+Captain Rhimebeard
+The Oligarchy 
+Illsa Haugen
+Ismara Nygard 
+
 ### Other Exalted
 * [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)
  

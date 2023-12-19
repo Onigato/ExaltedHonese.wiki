@@ -9,7 +9,7 @@
 ## (Exalted)
 * [Screeching Winds of the North](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
 ## (Supporting Characters)
-### Honsunie
+### Honese
 * [Emperor Hon Jianhu](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu)
 * [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid)
 * [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)

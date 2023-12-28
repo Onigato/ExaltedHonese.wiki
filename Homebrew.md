@@ -33,6 +33,7 @@ As Mighty Training of the Sun's Legion, except improves Harmonious Academic Meth
 Silver Moon Changes Tides:
 Prereqs: Terrifying Beastman Alteration, Perfected
 Hybrid Interaction, Devastating Ogre Enhancement Essence 5/ Int5
+
 Like the Moon pulls the tides and changes the shore so too does it 
 have a pull to change upon the Guardians. Lunars that acquire this 
 knack can shift the mutation points of their Deadly Beastman 

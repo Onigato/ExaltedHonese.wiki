@@ -28,3 +28,17 @@ Duration: Permanent
 Prerequisite Charms: Legendary Scholar Curriculum
 
 As Mighty Training of the Sun's Legion, except improves Harmonious Academic Methodology instead.
+
+# Knacks
+
+Silver Moon Changes Tides
+Prereqs: Terrifying Beastman Alteration, Perfected
+Hybrid Interaction, Devastating Ogre Enhancement Essence 5/ Int5
+Like the Moon pulls the tides and changes the shore so too does it 
+have a pull to change upon the Guardians. Lunars that acquire this 
+knack can shift the mutation points of their Deadly Beastman 
+Transfermation Once during the Lunar Year. They may not reallocate
+these points again until after Calibration has been completed. Lunars that 
+use this knack's ability while in the Wyld may do so once per season.
+This Knack may be required at 7 Ess/ 7 Sta which allows the ability to 
+be used once a month outside the Wyld and at will within.

@@ -40,5 +40,5 @@ knack can shift the mutation points of their Deadly Beastman
 Transfermation Once during the Lunar Year. They may not reallocate
 these points again until after Calibration has been completed. Lunars that 
 use this knack's ability while in the Wyld may do so once per season.
-This Knack may be required at 7 Ess/ 7 Sta which allows the ability to 
+This Knack may be reaquired at 7 Ess/ 7 Sta which allows the ability to 
 be used once a month outside the Wyld and at will within.

@@ -1,0 +1,3 @@
+# Wind Commander
+
+He is the Current Wind Commander of the Haslanti League AIr Ship Fleet. He is in charge of the maintenance, and issuance of Air Ships for use in trade and combat situations. He is the one who allowed the use of the Hailstorm for the transport of the Diplomat and her team to Honsunie. He met with Captain Adrail when the ship stopped off at the Aeyrie and decided to impound the ship while the formal inquiry is conducted regarding the return of the ship without the diplomatic team.   

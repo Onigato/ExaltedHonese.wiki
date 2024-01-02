@@ -17,7 +17,7 @@
 * [Soto](https://github.com/Onigato/ExaltedHonese/wiki/Soto)
 * [Mara of House Keas](https://github.com/Onigato/ExaltedHonese/wiki/Mara-of-House-Keas)
 ### Haslanti League
-* [Wind Admiral Twenty-one Kestrals]
+* [Wind Admiral Twenty-one Kestrals](https://github.com/Onigato/ExaltedHonese/wiki/Wind-Commander-Twenty%E2%80%90one-Kestrels)
 * [Fyrd Commander Bjorn Vorijinson]
 * [Ice Squadron Commander Blue Dragonfish]
 * [Grandmother Keen Eyed Snowcat]

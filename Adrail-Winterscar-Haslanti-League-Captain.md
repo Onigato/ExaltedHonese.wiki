@@ -179,10 +179,37 @@ Adrail has been taken in by the Prosperous Men of the League he wishes to grow h
     <td>+8</td>
     <td>^9 XP</td>
   </tr>
+  <tr>
+    <td>RW 2</td>
+    <td>Gain</td>
+    <td>+6</td>
+    <td>15 XP</td>
+  </tr>
+  <tr>
+    <td>RW 10</td>
+    <td>Gain</td>
+    <td>+4</td>
+    <td>~29 XP</td>
+  </tr>
+  <tr>
+    <td>RW 15</td>
+    <td>Gain</td>
+    <td>+4</td>
+    <td>33 XP</td>
+  </tr>
+  <tr>
+    <td>RW 18</td>
+    <td>Gain</td>
+    <td>+4</td>
+    <td>37 XP</td>
+  </tr>
 </table>
 <p> ** In-game date that the experience points were spent or accrued</p>
 <p> ^ Denotes Exaltation and expenditure of XP to create Base Build.
 Totals Reflect Changes after Exaltation</p>
+<p> ~ Denotes Error in initial Exaltation build with Adrail believing 
+he could purchase additional mutation points like in Heroic Mortal Book
+for Fae-Blooded. XP spent as refunded and total reflects changes</p>
 
 <head>
 <h1> Screeching Winds of the North (Casteless Lunar Exalt)</h1>
@@ -195,7 +222,9 @@ Totals Reflect Changes after Exaltation</p>
 <h2>Exaltation!</h2>
 Adrail along with his companions, Magistrate Kaizoku's forces, Glow Ming, and Wei Da's Bodyguard Woe Bow had infiltrated the hiding place of Mahotsukai (aka Mofa Shiyong) in the guild warehouse located at the river docks. The group entered the building through a tunnel leading from the sewers. they took a moment to plan and Serus had Climbed into the rafters. Adrail not being able to see in the dark but sensing the danger from the bolts causing the troops to die had decided to call the blaggard out. He yelled into the dark, "Mofa Shiyong you are a coward come out and face us like a man!" this infuriated the monster causing him to retort with, " How Dare You use that NAME!" and he sent a Cript Bolt hurtling at the party killing yet another troop member. The fiend had been attacking the magistrate's troops and had been picking them off one at a time with his Cript Bolt and his anima was causing them to reawaken as zombies the instant they died. Adrail chose not to allow any more individuals to become zombie slaves of this Anathema and chose to step away from the group as Magistrate Kaizoku had stepped around to protect her troops. He yelled out, "Mofa Shiyong! You are a weakling and a cull! You hide behind these zombies come and face us like a man! I will make it my life's mission to make it so the word Mofa becomes the word for a failure and weakling creation over! So that when people hear the words Mofa Shiyong they know your true worth!" This taunt worked and caused the Necromancer to fire his crypt bolt at Adrail as the spectral hands flew at the captain time slowed and the world went dark! 
 <h3>The Many-Faced Lady grants her blessing</h3>
-Adrail's vision returned he was in a liminal space. Before him in the soft glow of Moon Light stood a personage its features neither male nor female. It had a soft pleasing tone to its voice. I looked at Adrail and said, "Go my child. Accept my blessing and return home, seek the mothers. Defeat this foe and earn my pleasure!" at the end of their words the moonlight became brighter until it engulfed him and in his eye he saw a great eagle flying toward him. Adrail awoke from this dream state as the crypt bolt was about to strike him. His new instincts along with those of his former self blazed forth and he used Armor Forming Method to burst his chest piece and most of his clothing and his skin expanded and cracked like the shell of an egg hatching in an explosive fashion. He stood up and shook off the assault now empowered by the Lady of Mysteries and stood to face Mahotsukia. 
+Adrail's vision returned he was in a liminal space. Before him in the soft glow of Moon Light stood a personage its features neither male nor female. It had a soft pleasing tone to its voice. I looked at Adrail and said, "Go my child. Accept my blessing and return home, seek the mothers. Defeat this foe and earn my pleasure!" at the end of their words the moonlight became brighter until it engulfed him and in his eye he saw a great eagle flying toward him. Adrail awoke from this dream state as the crypt bolt was about to strike him. His new instincts along with those of his former self blazed forth and he used Armor Forming Method to burst his chest piece and most of his clothing and his skin expanded and cracked like the shell of an egg hatching in an explosive fashion. He stood up and shook off the assault now empowered by the Lady of Mysteries and stood to face Mahotsukia. Adrail transformed into a Giant Golden Eagle and channeled the purity of the Moon's Light within this darkened space to use Scathing Lunar Condemnation to turn the Zombies within the area forcing them to flee instead of attacking the troops. Along with the remaining members of his group also newly exalted did battle with Mahotsuki. The coward dodged each of us at every turn no matter how powerful or great the attacks made against him. As the curr began to flee Adrail called upon the surging essence of his new exaltation he changed form once Again into a hulking Birdman (see above image) to invoke a relentless fury and combining Relentless Hounds Pursuit, Foe Marking Technique, and Wasp-Sting Blurr he rushed at Mahotsuki and they both rocketed out of the warehouse through the wall as they moved ever fast taking 14 ticks of actions in under 1/2 a second they find themselves on the Great North Road outside of Hon. as his surge begins to ebb Adrail calls upon long-forgotten instinctual knowledge from the Many-Faced Lady and used River Reflects Desire to try and stall the Abyssal in doing so the Abyssal gazed upon the illusion and took a massive burst of Ressinance causing massive mutations in his appearance to occur. As he was fleeing he yelled," I loved you, but now I will kill you again!" and he disappeared into the distance. Adrail collapsed to his knees. Still retaining his perfected Deadly Beastman Transformation (DBT) Adrail saw upon the horizon a familiar friendly sight his airship and crew returning from Nexus after retrieving 2 tons of steel for Sadira to use in the construction of talismens to protect the people of Hon. His wings unfurled to thier full span and flew to his ship. He took command from the air ordering Andren to come along hard and ordered Rune and Longfist to prepare the boiler to fire the cannon. Commanding the crew to watch for him and target the nearest group of zombies to assist the Honesses Military in stemming the flow of the dead rampaging in the city. After landing he was able to reconvene with Magistrate Kaizoku (Dawn Caste Solar) Serus (Night Caste Solar) and Wei Da (Great Snowy Owl Lunar) where they received an immediate summons to meet with Diamond Orchid. Upon arriving at the barracks they were escorted to Diamond Orchid's office. Ad where after a cryptic meeting and some theatrical posturing Adrial was asked to leave Hon that night. He invited Serus and the rest of the newly exalted crew to go with him as he followed the Moon's advice and headed for home to seek the aid of the Mothers. Serus agreed to come but Wei Da and Kaizoku decided to not tag along. Knowing full well that the others would be along Adrail stopped off at Sadiras to speak with the Saturnian in her employ and settle up for the shipment. Adrail arrived at the boat around 2 hours until midnight and was awaiting his additional passengers when like Kronk from the Emperor's New Groove Lady Kaizoku arrived with Fulmine and her squire. Shortly After a small snow owl slammed into the side of the boat and turned back into Wei Da. Tyra Libdholm arrived bearing a sealed missive for the Oligarchs and told me to make haste for the League. Adrail, his crew, and their coterie of new exalts set off for the Haslanti League and Iceholm.
+
+
 
 
 </body>

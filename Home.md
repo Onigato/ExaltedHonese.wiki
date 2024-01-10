@@ -24,7 +24,8 @@
 * [Captain Rhimebeard]
 * [The Oligarchy]
 * [Illsa Haugen]
-* [Ismara Nygard] 
+* [Ismara Nygard]
+* [Keen-eyed Snowcat]
 
 ### Other Exalted
 * [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)

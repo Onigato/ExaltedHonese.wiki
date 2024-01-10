@@ -7,8 +7,11 @@ The most trained craft is trained as normal. Other Crafts need half xp rounded u
 # Background
 Background and merits can be trained and then purchase at a cost of 3xp per dots. That training can also apply to relevant Attributes or Abilities such as melee and war when training with new Soldiers for the Command background.
 
-##Artifact
+## Artifact
 The baseline to Attune an Artifact, either as a natively matching Magical Material or with no Magical Material bonuses, is a Wits + Lore, Difficulty 1 Ritual, taking 20 minutes to accomplish.
+
+### Crafting
+An artifact of rating X may be used in placed of X exotic component if it is strongly aligned with the intended new artifact. Otherwise it may count as a single exotic component.
 
 ## Influence
 Influence doesn't work in the way RAW work. It's too damned silly. Instead your Influence is going to have a range, and the narrower the range the better it works within that range. It also works a little bit like Contacts, primary range and lower influence in a larger range.

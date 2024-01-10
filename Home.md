@@ -25,7 +25,7 @@
 * [The Oligarchy]
 * [Illsa Haugen]
 * [Ismara Nygard]
-* [Keen-eyed Snowcat]
+* [Keen-eyed Snowcat](https://github.com/Onigato/ExaltedHonese/wiki/Keen%E2%80%90Eyed-Snowcat)
 
 ### Other Exalted
 * [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)

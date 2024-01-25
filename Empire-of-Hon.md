@@ -51,3 +51,10 @@ Focused on textile and dyework, held by [Kaizoku Keas](https://github.com/Onigat
 ## 
 ### Chitou of House Caras
 Focused on mining and metal work, held by [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)
+
+# Topography and Climate
+
+## Weather 
+Mild. Hotter in Fire and colder in Air, but realistically? The planet Earth doesn't REALLY have an analog. Too far from the Inland Sea to be Mediterranean, not mountainous enough to be Alpine, not flat enough to be Polish, Steppes, or Moorish. 
+
+The weather is mild. The average rainfall is about 25 inches annually (roughly 600 mls for our Canadian friend), with annual average temperatures being right around 60F (15.5C). Light snows in Air but seldom sticking for more than a day or two, and even that only REALLY in Resplendent Air. SOME Lake Effect weather due to the Grey River, but even that's mild because it's not THAT big a body of water, only about 20 miles across and so even comparisons to like Lake Michigan or the Great Salt Lake in Utah don't work well.

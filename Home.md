@@ -42,3 +42,6 @@
 # Unique to the game!
 * [Homebrew](https://github.com/Onigato/ExaltedHonese/wiki/Homebrew) and [House Rules](https://github.com/Onigato/ExaltedHonese/wiki/House-Rules)
 </body>
+
+#Resources
+* https://github.com/Onigato/ExaltedHonese/wiki/Resources

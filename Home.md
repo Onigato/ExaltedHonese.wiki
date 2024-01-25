@@ -44,4 +44,4 @@
 </body>
 
 # Resources
-* https://github.com/Onigato/ExaltedHonese/wiki/Resources
+* [Resources](https://github.com/Onigato/ExaltedHonese/wiki/Resources)

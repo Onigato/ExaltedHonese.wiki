@@ -1,6 +1,8 @@
 The place we started at, control by [Emperor Hon Jianhu, the Eighth of his name, King of the Western shores, Guardian of the Eastern marches](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu). It's greatest champion, head of military and magistracy [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid) helps to manage most of it.
 
 # Culture
+## Birthdays
+Honese celebrate their birthdays by giving to others.
 ## Grooming
 People in Hon are able to take care with specialise shampoo thx to simple alchemical procedures and abondance of water. People in the major city enjoy in-door plumbing but have to heat the water themselves making public bath a popular option.
 Most men in Hon lack facial hair but a few lucky ones are able to grow they beards into Manchu, Goatee or some even bushy full beard.

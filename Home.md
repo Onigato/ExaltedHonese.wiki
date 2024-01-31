@@ -7,7 +7,7 @@
 * [Serus Valko](https://github.com/Onigato/ExaltedHonese/wiki/Serus-Valko)
 * [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
 ## (Exalted)
-* [Screeching Winds of the North](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-screeching-winds-of-the-north-casteless-lunar-exalt)
+* [Relentless Hailstorm](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-relentless-hailstorm-full-moon-lunar-exalt)
 ## (Supporting Characters)
 ### Honese
 * [Emperor Hon Jianhu](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu)

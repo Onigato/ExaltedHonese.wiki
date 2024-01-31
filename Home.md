@@ -20,12 +20,11 @@
 * [Wind Admiral Twenty-one Kestrals](https://github.com/Onigato/ExaltedHonese/wiki/Wind-Commander-Twenty%E2%80%90one-Kestrels)
 * [Fyrd Commander Bjorn Vorijinson]
 * [Ice Squadron Commander Blue Dragonfish]
-* [Grandmother Keen Eyed Snowcat]
+* [Grandmother Keen Eyed Snowcat](https://github.com/Onigato/ExaltedHonese/wiki/Keen%E2%80%90Eyed-Snowcat)
 * [Captain Rhimebeard]
 * [The Oligarchy]
 * [Illsa Haugen]
 * [Ismara Nygard]
-* [Keen-eyed Snowcat](https://github.com/Onigato/ExaltedHonese/wiki/Keen%E2%80%90Eyed-Snowcat)
 
 ### Other Exalted
 * [Suresh Abbatichio](https://github.com/Onigato/ExaltedHonese/wiki/Suresh-Abbaticchio)

@@ -212,7 +212,7 @@ he could purchase additional mutation points like in Heroic Mortal Book
 for Fae-Blooded. XP spent as refunded and total reflects changes</p>
 
 <head>
-<h1> Screeching Winds of the North (Casteless Lunar Exalt)</h1>
+<h1> Relentless Hailstorm (Full Moon Lunar Exalt)</h1>
 </head>
 <subhead>
    

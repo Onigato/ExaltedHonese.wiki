@@ -44,7 +44,7 @@ From then to the start of the campaign, Wei Da, worked on becoming an influencia
 ## Yuxi
 Brief Description: Yuxi is a very intelligent slave runaway who's put all her energy into discovering the secrets of the world.  She's of a smaller build and is always looking for new information about the world and the people in it. She is socially awkward social (2, 1, 3) pretty dexterous (2, 3, 2) but very intelligent, (3,5,2). Shes typically in casual or work wear out and about but likes comfortable clothing to read and relax in.
 * Yuxi is left handed and makes her inventions left handed, leading to Wei Dan becoming ambidexterous to compensate.
-* Yuxi has green eyes and long black hair, and wears comfortable work cloths with pants that have many pockets.
+* Yuxi has green eyes and brown golden hair but she keeps it short for practical reasons, and wears comfortable work cloths with pants that have many pockets.
 * Yuxi has won every single board game against Wei Da, ever.
 * Yuxi has an extremely good memory and eye for detail, which has helped her alot on the streets.
 * Yuxi was capable of using thaumaturgy.

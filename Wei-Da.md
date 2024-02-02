@@ -42,6 +42,7 @@ From then to the start of the campaign, Wei Da, worked on becoming an influencia
 * Wei Da frequently uses outdated laws in order to convince people to do what he wants.
 * Wei Da suffers from nightmares of the city of Hon burning, seeing Yuxi running into the distance. He has told no one of these.
 ## Yuxi
+# Brief Description: Yuxi is a very intelligent slave runaway who's put all her energy into discovering the secrets of the world.  She's of a smaller build and is always looking for new information about the world and the people in it. She is socially awkward social (2, 1, 3) pretty dexterous (2, 3, 2) but very intelligent, (3,5,2). Shes typically in casual or work wear out and about but likes comfortable clothing to read and relax in.
 * Yuxi is left handed and makes her inventions left handed, leading to Wei Dan becoming ambidexterous to compensate.
 * Yuxi has green eyes and long black hair, and wears comfortable work cloths with pants that have many pockets.
 * Yuxi has won every single board game against Wei Da, ever.
@@ -51,6 +52,7 @@ From then to the start of the campaign, Wei Da, worked on becoming an influencia
 * Yuxi was never more excited then seeing one of her creations working for the first time, or seeing something brand new.
 * Yuxi loves sweets and had them tucked around everywhere she worked, sometimes on Wei Da himself.
 ## Evrart
+# Brief Description: Very charismatic very dangerous guild high functionary that is perpetually jovial and outwordly nice, but a very manipulative self serving dude who who's poilitical class outweighs Wei Da's. 
 * Evrart is a high ranking guild official with connections all across Hon and extended beyond
 * Evrart knows anyone worth knowing in Hon and could probably get you a meeting with them
 * Evrart wears a thick custom suit and pants that manage to cover his entire body, though he lacks any other accessories

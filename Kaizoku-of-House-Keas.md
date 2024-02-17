@@ -166,3 +166,5 @@ Even more eccentric than Kaizoku's fashion sense, Fulmine has worked glowing mat
 ## Favorite
 ### Food
 Kaizoku's favorite food is poppy seed cake, followed by chocolate cheese cake.
+
+Kaizoku is now the Plenipotentiary of the Eastern Reaches, managing 274 Magistrates

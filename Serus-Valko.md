@@ -2,6 +2,8 @@
 <Head> 
    <h1>Serus Valko</h1>
 </head>
+<subhead>
+<img src= "https://github.com/Onigato/ExaltedHonese/blob/3c557ae2a52edaf3946be8e0f69fa861676a2f1b/Serus_-the-NIght-Blade.jpg"> 
 <body>
    <h2> "I Wager my Life on my Blade."</h2>
 

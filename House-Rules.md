@@ -43,6 +43,11 @@ Taking Huge two or three times on Warform is just... rude.
 Onigato- Half Castes can Learn Solar Circle Sorcery they must meet the minimum requirement in order to do so.
 
 # General
+## Underling XP
+### Henchmen
+They get 1/3rd xp for any story they are a part off
+### Retainer
+They get 1/10th xp of their associated PC
 ## Training with rolls
 Features can be instantly trained after rolling the feature a certain amount of time in play
 Attributes: current x20

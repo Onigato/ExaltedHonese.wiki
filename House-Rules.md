@@ -43,6 +43,8 @@ Taking Huge two or three times on Warform is just... rude.
 Onigato- Half Castes can Learn Solar Circle Sorcery they must meet the minimum requirement in order to do so.
 
 # General
+## Defence values
+Dodge Defence value equals half of a being's Dex+Dodge+Relevant Speciality to situation. Awaken Being will both add Essence to this sum and round up while regular being will round down.
 ## Underling XP
 ### Henchmen
 They get 1/3rd xp for any story they are a part off

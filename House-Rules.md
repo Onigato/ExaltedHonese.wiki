@@ -2,7 +2,7 @@
 
 # Abilities
 ## Craft
-The most trained craft is trained as normal. Other Crafts need half xp rounded up and take half the training time.
+The most trained craft is trained as normal. Other Crafts need half xp and take half the training time.
 
 # Background
 Background and merits can be trained and then purchase at a cost of 3xp per dots. That training can also apply to relevant Attributes or Abilities such as melee and war when training with new Soldiers for the Command background.

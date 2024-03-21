@@ -1,1 +1,3 @@
 University cycle is 16 weeks per semester, starting 2nd week of Air, ending 6th RW, followed by two weeks off. Next semester starts 22nd RW, ending on the 27DE. This again is followed by two weeks off, with classes starting the third semester on the 15AW, finally ending 20AF. There are special classes through Resplendent and Descending Fire, but no primary classes through the hottest months or Calibration. 
+
+Graduation occurs during the first week of AA, generally on Jupiter's Day.

@@ -73,7 +73,7 @@ Adrail has been taken in by the Prosperous Men of the League he wishes to grow h
     <td>Roll</td>
   </tr>
   <tr>
-    <td><a herf="#https://github.com/Onigato/ExaltedHonese/wiki/Andren-Rothwell">Andren Rothwell</a></td>
+    <td><a herf=#https://github.com/Onigato/ExaltedHonese/wiki/Andren-Rothwell>Andren Rothwell</a></td>
     <td>Crystal</td>
     <td>Mortal</td>
     <td>1st Mate</td>

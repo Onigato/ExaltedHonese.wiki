@@ -4,7 +4,7 @@
 
 [Andren Rothwell](https://github.com/Onigato/ExaltedHonese/wiki/Andren-Rothwell) 1st mate of Swift Wind 
 
-[Alvis Bartram]()\(Alvisa Bartram Female) Quartermaster of Swift Wind
+[Alvis Bartram](https://github.com/Onigato/ExaltedHonese/wiki/Alvis-Bartrem)\(Alvisa Bartram Female) Quartermaster of Swift Wind
 
 [Jens Eyolf]() Bos'en of Swift Wind
 

@@ -19,3 +19,6 @@ Young built Leaguesman, stand 6'-5" tall, Long braided blond hair to waist. Loya
 \* Speciality in Grappling 2 DOTS
    
 \* Specialty in Intimidation 2 DOTs (Larger than Life)
+
+#### Merits
+Exceptional Strength  

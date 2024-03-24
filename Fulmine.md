@@ -55,7 +55,7 @@ SAVANT
 CRIMINAL
 + Athletics       2
 + Awareness       2
-+ (F)Dodge          3
++ Dodge           3
 + Larceny
 + Stealth
 

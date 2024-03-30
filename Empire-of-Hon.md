@@ -30,6 +30,9 @@ Harbor mistress of Honsunai on Sunsday, Moonsday, Marsday, and Saturnsday, and s
 ## Hibusa Rimoku
 H.R. is what everyone calls Hibusa Rimoku, the person in charge of filing intra-office sexual relations forms. In triplicate.
 
+## San-san
+A magistrate assigned to work under Kaizoku.
+
 # Temples
 ## Saturn
 ### High Priestess Kordito

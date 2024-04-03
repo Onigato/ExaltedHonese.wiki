@@ -1,7 +1,8 @@
 ![](https://raw.githubusercontent.com/Onigato/ExaltedHonese/main/ArcherAI.png)
 
-[Bio]
+Grand Daughter of the master weaver Shen of Chitou Keas, Yusha had an early and exemplary career in the military until she abruptly left one day to go back home. She's never been clear on why she did so, but her timing allowed her to offer her service to the Keas family to train their daughter in the art of war. 
 
+She kept working for Kaizoku afterward as the head of her archers but was on leave when the Mófǎ Shǐyòng incident happened to take care of their newborn.
 
 ***
 
@@ -13,8 +14,8 @@ Gender:         Female
 Age:            34
 Birthday:       27th of Ascending Water
 
-Concept:	-
-Motivation:     -
+Concept:	Harsh trainer of the war skill
+Motivation:     Have one of her kids be a great warrior
 Intimacies:	Kaizoku, Commander
                 Hon, Homeland
                 Shen, grand father, Master weaver DB in Chitou Keas

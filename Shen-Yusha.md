@@ -14,13 +14,13 @@ Gender:         Female
 Age:            34
 Birthday:       27th of Ascending Water
 
-Concept:	Harsh trainer of the war skill
+Concept:	Career officer now focussing on being a mom
 Motivation:     Have one of her kids be a great warrior
 Intimacies:	Kaizoku, Commander
                 Hon, Homeland
                 Shen, grand father, Master weaver DB in Chitou Keas
 
-Theme Song:     X - X
+Theme Song:     Power To Strive - https://www.youtube.com/watch?v=baIwO_XZU8o
 
 
 21/21

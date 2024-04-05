@@ -224,8 +224,338 @@ Adrail along with his companions, Magistrate Kaizoku's forces, Glow Ming, and We
 <h3>The Many-Faced Lady grants her blessing</h3>
 Adrail's vision returned he was in a liminal space. Before him in the soft glow of Moon Light stood a personage its features neither male nor female. It had a soft pleasing tone to its voice. I looked at Adrail and said, "Go my child. Accept my blessing and return home, seek the mothers. Defeat this foe and earn my pleasure!" at the end of their words the moonlight became brighter until it engulfed him and in his eye he saw a great eagle flying toward him. Adrail awoke from this dream state as the crypt bolt was about to strike him. His new instincts along with those of his former self blazed forth and he used Armor Forming Method to burst his chest piece and most of his clothing and his skin expanded and cracked like the shell of an egg hatching in an explosive fashion. He stood up and shook off the assault now empowered by the Lady of Mysteries and stood to face Mahotsukia. Adrail transformed into a Giant Golden Eagle and channeled the purity of the Moon's Light within this darkened space to use Scathing Lunar Condemnation to turn the Zombies within the area forcing them to flee instead of attacking the troops. Along with the remaining members of his group also newly exalted did battle with Mahotsuki. The coward dodged each of us at every turn no matter how powerful or great the attacks made against him. As the curr began to flee Adrail called upon the surging essence of his new exaltation he changed form once Again into a hulking Birdman (see above image) to invoke a relentless fury and combining Relentless Hounds Pursuit, Foe Marking Technique, and Wasp-Sting Blurr he rushed at Mahotsuki and they both rocketed out of the warehouse through the wall as they moved ever fast taking 14 ticks of actions in under 1/2 a second they find themselves on the Great North Road outside of Hon. as his surge begins to ebb Adrail calls upon long-forgotten instinctual knowledge from the Many-Faced Lady and used River Reflects Desire to try and stall the Abyssal in doing so the Abyssal gazed upon the illusion and took a massive burst of Ressinance causing massive mutations in his appearance to occur. As he was fleeing he yelled," I loved you, but now I will kill you again!" and he disappeared into the distance. Adrail collapsed to his knees. Still retaining his perfected Deadly Beastman Transformation (DBT) Adrail saw upon the horizon a familiar friendly sight his airship and crew returning from Nexus after retrieving 2 tons of steel for Sadira to use in the construction of talismens to protect the people of Hon. His wings unfurled to thier full span and flew to his ship. He took command from the air ordering Andren to come along hard and ordered Rune and Longfist to prepare the boiler to fire the cannon. Commanding the crew to watch for him and target the nearest group of zombies to assist the Honesses Military in stemming the flow of the dead rampaging in the city. After landing he was able to reconvene with Magistrate Kaizoku (Dawn Caste Solar) Serus (Night Caste Solar) and Wei Da (Great Snowy Owl Lunar) where they received an immediate summons to meet with Diamond Orchid. Upon arriving at the barracks they were escorted to Diamond Orchid's office. Ad where after a cryptic meeting and some theatrical posturing Adrial was asked to leave Hon that night. He invited Serus and the rest of the newly exalted crew to go with him as he followed the Moon's advice and headed for home to seek the aid of the Mothers. Serus agreed to come but Wei Da and Kaizoku decided to not tag along. Knowing full well that the others would be along Adrail stopped off at Sadiras to speak with the Saturnian in her employ and settle up for the shipment. Adrail arrived at the boat around 2 hours until midnight and was awaiting his additional passengers when like Kronk from the Emperor's New Groove Lady Kaizoku arrived with Fulmine and her squire. Shortly After a small snow owl slammed into the side of the boat and turned back into Wei Da. Tyra Libdholm arrived bearing a sealed missive for the Oligarchs and told me to make haste for the League. Adrail, his crew, and their coterie of new exalts set off for the Haslanti League and Iceholm.
 
-
-
+## Charms & Knacks
+<table style="border:20px solid black" id="HailstormCharms">
+<tr>
+    <td>Name</td>
+    <td>Type</td>
+    <td>Durration</td>
+    <td>Cost</td>
+    <td>Effect</td>
+</tr>
+<tr>
+    <td>1st Dexterity Excellency</td>
+    <td>Reflexive</td>
+    <td>Instant</td>
+    <td>1M per Die</td>
+    <td>Some Lunar Exalted excel at using their natural talents.
+The Exalt player can invoke this Charm when making a roll
+based on the relevant Attribute. This Charm adds one die to
+that roll per mote spent. This Charm is the most common
+source of dice added to rolls; no combination of Charms can
+add more than (Dexterity) dice to the roll.
+This Charm can also enhance unrolled uses of the relevant
+Attribute. Common examples of this are increasing Defense
+Values with the Dexterity Excellency, climbing the Feat of
+Strength chart with the Strength Excellency or increasing alcohol
+Tolerance with the Stamina Excellency. When enhancing a
+static value, each success rolled with dice from this Excellency
+increases the effective relevant Attribute by two for an instant.
+Thus, one success increases Defense Value by one.
+This Excellency, other Excellencies and other dice-adding
+Charms cannot create actions. They may supplement existing
+actions or increase static values that are already in use. Each Charm
+use also functions only for a single instant or taskthe Charm
+supplementsasingleattackordefensebutmustbeactivatedmultiple
+times for multiple attacks or defenses, even on the same tick.
+Essence Overwhelming may be Comboed with the
+Second Excellency, but can never be used on the same roll
+as the Third Excellency.</td>
+</tr>
+<tr>
+    <td>2nd Stamina Exellency</td>
+    <td>Reflexive</td>
+    <td>Instant</td>
+    <td>2M per success</td>
+    <td>Lunars with this Charm consistently apply their base
+potential to solve problems. The characters player may invoke
+this Charm when making a roll based on the relevant Attribute.
+The character spends up to (Stamina) in motes, adding one
+success to the roll for every two motes. Each success purchased
+with this Charm is the equivalent of two dice purchased with
+the First Excellency or another dice-adding Charm. See Exalted,
+page 185, for examples on how this works.
+This Charm can enhance unrolled uses of the relevant Attribute,
+just as the First Excellency. Each two motes spent increases
+the Attribute by two for an instant action or task, functioning
+just as a single rolled success with the First Excellency.
+Essence Triumphant may be Comboed with the First
+Excellency, but it can never be used on the same roll as the
+Third Excellency.</td>
+</tr>
+<tr>
+    <td>Third Charisma Excellency</td>
+    <td>Reflexive</td>
+    <td>Instant</td>
+    <td>4M</td>
+    <td>Lunars with this Charm obey their instincts, saving
+themselves from failure. A characters player may activate
+this Charm after making a roll based on the relevant Attribute.
+She then makes the roll again, using the new result if
+she prefers. The Lunar can use this Charm to enhance static
+values based on the relevant Attribute. Doing so doubles
+the characters Attribute for one instant or task, increasing
+applicable Defense Values by half the relevant Attribute.</td>
+</tr>
+<tr>
+    <td>Ox Body Technique</td>
+    <td>Perminant</td>
+    <td>Perminant</td>
+    <td>NA</td>
+    <td>Lunar Exalted are able to take blows far better than
+weak things such as mortals or castles. As anyone who has
+fought Lunars knows, Lunas Chosen can suffer grievous
+injuries and keep on fi ghting. This Charm gives the Lunars
+additional health levels.
+A player may purchase this Charm multiple times, but no
+more than once per dot of Stamina. Each purchase provides
+two additional Dying health levels (see Exalted, pp. 150-151)
+and the players choice of the following:
+ Two -1 health levels
+ Four -2 health levels</td>
+</tr>
+<tr>
+    <td>Hide Toughening Essence</td>
+    <td>Reflexive</td>
+    <td>Scene Long</td>
+    <td>1M per 2 Soak</td>
+    <td>The Lunar Exalted know how to keep themselves alive.
+Stewards use this Charm to increase their soak.
+Each mote spent on this Charm purchases two points of
+bashing and lethal soak for the rest of the scene. A character
+may spend up to (Essence) motes, and this added, innate
+soak stacks with armor.</td>
+</tr>
+<tr>
+    <td>Bruise Relief Method</td>
+    <td>Reflexive</td>
+    <td>Instant</td>
+    <td>1m/G 2M/RLF 2M</td>
+    <td>Stewards heal quickly, the better to keep up with their
+duties. This Charm heals one level of bashing damage
+the character has suffered for each mote spent. She may
+recover no more than (Stamina) levels of bashing damage
+in a single action.
+Characters may activate this Charm even when
+unconscious.
+A Lunar may commit two motes when activating
+Deadly Beastman Transformation in order to regenerate
+one level of bashing damage refl exively each action; this
+does not stack with deliberate activations of this Charm
+for greater healing.</td>
+</tr>
+<tr>
+    <td>Halting the Scarlet Flow</td>
+    <td>Reflexive</td>
+    <td>Instant</td>
+    <td>2M/G 2M/LFR 2M</td>
+    <td>Silver light shines from the Lunars wounds as lacerations
+close and bones knit instantly. When the light fades,
+all that is left are a few bruises. Each use of this Charm heals
+a single level of lethal damage. This miscellaneous action
+may be performed as part of a flurry.</td>
+</tr>
+<tr>
+    <td>Hide the Cunning Hunter</td>
+    <td>Reflexive</td>
+    <td>Indefinate</td>
+    <td>2M</td>
+    <td>This very basic Charm allows the Lunar Exalted to
+conceal any distinctive marks they might have, including
+their protective moonsilver tattoos. With just a second of
+concentration, any of the tattoos, scars or blemishes the
+character desires fade completely into the Lunars body, where
+they cannot be detected by sight or touch. (Supernatural
+senses still reveal them.) They remain hidden as long as the
+character commits the necessary Essence.</td>
+</tr>
+<tr>
+    <td>Dog Tounge Method</td>
+    <td>Simple</td>
+    <td>Scene Long</td>
+    <td>1M w/o 1wp</td>
+    <td>Stewards may communicate with all things in their
+domain. Dog-Tongue Method gives a character the ability
+to speak the many tongues of animals. This Charm makes
+natural animals (or other creatures that potentially understand
+the same sounds and gestures) valid targets for all social
+attacks, because the Lunar can now communicate even the
+most complex ideas to them.
+A character may choose to activate this Charm without
+the Willpower cost. This variation allows her to speak only
+to animals whose shape she currently takes.
+When in animal form, a character using Dog-Tongue
+Method can also speak any human tongue she knows.
+With Perception 2, the character also understands the
+speech of animals while this Charm is active. Lunars may
+purchase this Charm with Perception 2 instead of Charisma
+2; the Charm is often then called Dog-Ear Method and
+functions only to understand animals until the character also
+has Charisma 2. Purchasing the Charm in this way requires a
+Perception Excellency instead of a Charisma Excellency.</td>
+</tr>
+<tr>
+    <td>*Towering Beast Form*</td>
+    <td>Perminant</td>
+    <td>1M or 2M</td>
+    <td>Allows Larger animal forms</td>
+    <td>Lunars without this Knack cannot master shapes any
+larger than something about the size of an adult moose.
+With it, even creatures as large as yeddim and tyrant lizards
+become valid targets of the sacred hunt. This Knack expands
+the range of possible spirit shapes for a starting character.</td>
+</tr>
+<tr>
+    <td>*Preys Skin Disguise*</td>
+    <td>Perminant</td>
+    <td>2M + 1wp</td>
+    <td>Allows mortals to be blood hunted</td>
+    <td>This Knack enables the Lunar to take the form of another
+human (or basically human creature). She develops
+an instinctive understanding of the different sacred hunt
+necessary to make humans valid targets of the hunt. Taking
+on a false human shape costs a point of Willpower.
+The base time of the hunt is half a day, during which
+time the character studies the persons habits and nature,
+absorbing them the same way she will steal the persons body.
+Some Lunars watch their victims covertly during the process;
+others hunt the target viciously, tormenting him and studying
+his reactions until the fi nal blow. The latter method is faster
+but more diffi cult to perform in high-population areas. Either
+way, its murder (unless the Lunar has Life of the Hummingbird
+and merely takes a persons shape temporarily). Taking
+a humans Hearts Blood triggers a Compassion roll in any
+character with Compassion 3 or greater, and each success
+adds one point of Limit to the Lunars total, no matter what
+his dominant Virtue may be.
+Lunars pursue human forms for many reasons: Having
+even a single human false form is useful when ones true form
+becomes dangerous and an animal shape is inappropriate.
+Some human forms are useful for their identities becoming
+Great Forks Minister of Lore is a signifi cant advantage. Finally, different human forms may have access to different
+resources. Stealing a wealthy merchants form gives the
+character a lot of money to throw around, and becoming a
+friendly socialite comes with a host of contacts and allies.
+Lunar Exalted may benefi t from these stolen Backgrounds
+temporarily, but they require effort to maintain otherwise,
+the investments dry up, and friends forget about the person
+who is no longer often around.
+Exalted and other human creatures may have Charms
+and other powers of their own. Taking on ones form through
+the sacred hunt does not give the Lunar access to any of their
+Essence-based powers. Taking a Lunars form in this way
+provides only the Lunars human true form, not the spirit
+shape or any other form the victim might know. For that, a
+character needs Taste of Lunas Champions.</td>
+</tr>
+<tr>
+    <td>*Quicksliver Second Face*</td>
+    <td>Perminant</td>
+    <td>1M</td>
+    <td>Faster Change</td>
+    <td>By spending an extra mote, the character may change
+shape as a Speed 3 action instead of a normal miscellaneous
+action, which is Speed 5. He can change more quickly between
+any two forms for the extra cost.</td>
+</tr>
+<tr>
+    <td>*Deadly Beastman Transfermation*(DBT)</td>
+    <td>Perminant</td>
+    <td>1M</td>
+    <td>Allows Warform</td>
+    <td>This Knack forms the basis of many Lunar battle techniques.
+Once a character learns it, she can shift into the
+fearsome war form of the Lunar Exalted, a monstrous amalgam
+of her two other true forms. The Steward usually gains
+several feet in height and increases proportionally in mass.
+Muscles ripple across her form, which usually has fearsomely
+long and sharp teeth and/or claws. Even if the Lunars spirit
+shape is something as harmless as a groundhog, the hybrid
+war form looks awesomely dangerous.
+War forms are stronger, faster and more resilient than the
+characters normal forms. They have animal characteristics
+that give them an edge. Lunars in war form heal even faster
+than other Exalted, and war form allows them to make use
+of special aspects of certain Charms, called Gifts. Because
+Dexterity, animal qualities, healing and Gifts can all be useful
+outside of combat, some Lunars use war forms for purposes
+other than combat. At the very least, the war form is a tool
+of purpose the Lunar dons this form to accomplish a goal.
+Design the war form as follows:
+* Bonus Attributes. When a character takes Deadly
+Beastman Transformation, her player adds one dot each to
+CHAPTER FIVE * CHARMS AND SHAPESHIFTING 137
+the characters Strength, Dexterity and Stamina. This increase
+can bring a characters physical Attributes above fi ve
+and only affect the character when she is in war form. Any
+improved Attributes are considered natural when calculating
+the Lunars dice maximums. (See the box on p. 128 for
+a description of natural Attributes.)
+* Wyld Mutations. The characters player adds mutations
+to the form to represent animalistic features. She chooses
+from the list of Wyld mutations in Exalted, pages 288-290,
+or creates her own, then applies these to the war form. The
+player has (Essence + 4) special bonus points to spend on
+mutations, using the costs given on page 101. Increases in
+Essence later on allow the player to choose further mutations
+or upgrade existing mutations.
+Ignore all negative aspects to these mutations beyond
+the obvious and frightening change in appearance. These are
+not actually Wyld mutations; they represent the admixture of
+human and animal of the hybrid form. Players can only choose
+or create mutations appropriate to the characters spirit shapes.
+Characters cannot take negative mutations, such as defi ciencies,
+and they cannot take single mutations multiple times.
+Players cannot apply the Large mutation to the war form;
+war forms are already larger and stronger than a normal human
+form. Players may, however, apply the Small mutation,
+accepting its benefi ts and penalties. This is how some Lunars
+create their smaller, less monstrous-seeming war forms. Players
+and Storytellers must remember that not all mutations
+are appropriate as animal Traits. Those that are not may be
+altered, at the Storytellers discretion, to represent an appropriate
+animal Trait.
+Some mutations alter the characters health level track.
+Ignore these changes; Lunar Exalted remain hard to wound even
+when their war form is slight and fast, and the increased resilience
+of the Exalted is represented by their Ox-Body Technique.
+Example: Travis creates a Lunar character whose spirit
+shape is a frog. At Essence 2, the characters war form has six
+points worth of mutations. Looking through the list of mutations,
+Travis takes Wall Walking for the frogs sticky pads. With two
+points left, he wants to take horns, but his Storyteller suggests
+that another mutation may be more in theme. Instead, Travis
+takes Frog Tongue.
+When the characters Essence increases, Travis may choose
+a benefi cial pox for the war form or wait until his characters Essence
+increases again to pick an affl iction. With those two points,
+he could also strengthen one of his Lunars current affl ictions to
+a blight-level mutation. Many mutations are not appropriate for
+upgrading, or do not yet have upgrades. There may not be any
+reasonable upgrade for Frog Tongue, but Travis could (with
+Storyteller approval) upgrade Wall Walking to make the character
+more capable in that activity.
+While in the war form, Lunars also gain a supernatural
+resilience that helps them survive terrible wounds. The Lunar
+does not actually heal any faster (that requires Charms such
+Bruise-Relief Method and Healing the Scarlet Flow). While
+in war form, however, a Lunar can completely regrow lost
+limbs or organs using such Charms. It takes at an hour to
+regenerate such an extreme wound.
+When a Lunar in war form falls into her Dying health
+levels, her wounds do not worsen. She does not lose additional
+levels of damage until she dies; instead, she remains
+that wounded until either someone stabilizes her with surgery
+(returning her to Incapacitated) or she uses a Charm to heal
+a point of lethal damage, which accomplishes the same effect.
+(For this reason, the Lunars Ox-Body Technique gives them
+two additional Dying health levels with each purchase.)
+Taking Deadly Beastman Transformation also allows the
+character to make better use of Gift Charms. Legend says that
+Luna herself composed Gift Charms for her Exalted. When
+a character learns a Charm with the Gift keyword, she gains
+abilities that she can activate automatically when she dons.</td>
+</tr>
 
 </body>
 </html>

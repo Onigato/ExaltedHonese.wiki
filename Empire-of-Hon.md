@@ -7,6 +7,19 @@ Honese celebrate their birthdays by giving to others.
 People in Hon are able to take care with specialise shampoo thx to simple alchemical procedures and abondance of water. People in the major city enjoy in-door plumbing but have to heat the water themselves making public bath a popular option.
 Most men in Hon lack facial hair but a few lucky ones are able to grow they beards into Manchu, Goatee or some even bushy full beard.
 Other hair for both sexes receive either no trimming or very light one.
+## Silver Standard in Hon
+Hon uses the Silver Standard for most transactions, with the Honese Dinar actually coming in at a full ounce of silver instead of the Guildian 2/3rds ounce. Purity is generally considered high, and the Honese Dinar is the standard of exchange within the borders of Hon. The Honese Dinar is actually a large currency for most peasantry, being roughly a week's wages for an apprentice or field laborer. As such the Dinar is divided into smaller currencies, of baser materials. The Honese Siu is a steel coin of a half-ounce, and there are 10 Honese Siu to a Honese Dinar. The Honese Yen is a copper coin of a tenth ounce, and 10 Honese Yen is equal to a Honese Siu. The smallest Honese "coin" is the Mite, made of pressed and baked clay with a copper foil, worth 1/10th of a Honese Yen. A Mite can't get you much, but five Mites to an apple is generally considered a fair rate during Air or Water. 3 Mites in Earth or Fire, 3 Mites for two apples in Wood generally.
+
+There is a fixed purchase cost for some staple foods though, one Yen for a day's rice ration, four Mites for a loaf of (heavily regulated to be a pound) bread.
+
+## Wedding Arrangments and Contracts
+In DB society it is often common for them to spend at least the first 100-200 years in some form of training either schooling, apprenticeship, scorsarium, or military. Due to the want for pure bloodlines, it is considered normal for DBs to procreate once every 50 years. This can lead to marriages. These marriages often have certain doweries or agreements based on class and station.
+
+Upper-economic class and you're dealing with EXTENSIVE negotiation between the families, contracts, writs, and rights, etcetera etcetera etcetera. Nobility USUALLY also has a lot of this but with different points of order in the "pre-nuptial agreements".
+
+The middle classes of people GENERALLY try to have dowries and agreements between families, but there's more often an "understanding" between the two groups based on economic advantage. Jim is an excellent blacksmith, and he's apprenticed to John, who doesn't have a son but DOES have a daughter. Jim IS GOING to marry John's daughter, and the smithy is the dowry.
+
+Lower-class, there generally wouldn't BE a formal "proposal of marriage", the two lovers just end up moving into the same house because she ends up pregnant and knows he's the father. WHOSE household they end up in depends on the circumstances of the moment. 
 
 # Nobility
 ## Daimyo

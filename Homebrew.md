@@ -46,3 +46,22 @@ be used once a month outside the Wyld and at will within.
 # Misc additions
 
 Breastpumps are a thing non-artifact items Resource 1 Resource 2 for ex quality.
+
+# The Nature of Beastmen and their creation in Creation:
+Beastmen created through Lunar non-Wyld charms, have what is termed as "internal mutations" and therefore can never be "Too Wyld for creation." However, this is not carte blanche to go crazy with their designs either. Any newly created Beastmen, again by using Lunar non-Wyld charms or effects, will have to use Heroic Mortal Character creation rules and must spend bonus points to purchase their Mutations. The Inheritance Background would apply, and the First Generation offspring would apply their Background as follows:
+
+***Celestial E3 Parent-Inheritance 2***
+
+***Celestial E4 or E5 Parent- Inheritance 3***
+
+***Celestial E6-8 Parent - Inheritance 4***
+
+***Celestial E9+ - Inheritance 5***
+
+The Offspring Does Not get a choice, they have a rating of inheritance, paying standard costs in either base Background Point or Bonus Points
+
+For every three generations separated from their Celestial ancestor reduce the Inheritance by 1, but never below 1.
+
+The essence of the higher essence parent prevails always!
+
+Half castes offspring may occur by Cult background or conception in demesne. 

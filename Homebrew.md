@@ -65,3 +65,16 @@ For every three generations separated from their Celestial ancestor reduce the I
 The essence of the higher essence parent prevails always!
 
 Half castes offspring may occur by Cult background or conception in demesne. 
+
+# Detecting high essence beings
+Okay, so rundown of "Being Spotted as a Being of High Essence". And this applies to ANY being of high enough Essence, not just Exalts. 
+
+The observer rolls their Perception + Occult vs a difficulty of [X = (6 - Observed Being's Essence)], MINIMUM 1. For every X successes they achieve above the base difficulty the more they are able to intuit about the observed being. Basic success gives "Essence User", 2x gives "Type (Solar, Lunar, DB, Awakened Mortal, whatever)", 3x or more gives Caste and additional details as the GM decides ***Just by looking at you***. 
+
+This is distinct from the Wits/Int + Occult to recognize details about "type" and Caste, that's just "recognizing the signs" and "knowing the differences".
+
+As an example, anyone observing Lady Keas Kaizoku who gets 4 successes on their roll will know she's a Solar. They will then roll Wits OR Int + Occult to "remember" details about what that means (number of successes required will vary on their background), and MAY actually realize that she's a Dawn based on the Wits/Int + Occult based on context clues. 
+
+If she was E5 though, the fact that she *is so in tune with Creation* shines through to anyone observant enough. It's not like Anima Flare, it's just the way she moves, the way she acts, the way she carries herself exudes such a level of competency that basically anyone who observes it realizes the fact that she's not "normal".
+
+Some of this is subject to change, especially the baseline difficulty, but (6 - Essence) feels about right. Even a baseline Exalt is detectable as such by someone who knows what they are looking for, but not easily. The truly powerful are obvious to anyone who witnesses them. Think Goku in Dragonball, and then Goku in the World Tournament in Z. Even when he wasn't in full fighting form people could just TELL he was strong.

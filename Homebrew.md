@@ -1,13 +1,6 @@
 # Mandate of the Demon Wizard
 The following section of the wiki houses ingame rules and rulings as stated by the Demon Wizard in Discord discussions. They are final until otherwise stated. May contain source material references for future use. 
 
-# Crafting Rules
-## Crafting success from multiple of the same item made:(Ordinal's Pg29 Repeat Business)
-
-It's not a -5 difficulty, it's a +5 dice for repeat business. But that repeat business bonus disappears if you don't work on the exact same pattern in a fortnight, i.e. you go adventuring for raw materials again and you lose the rhythm. Of course, the repeat-business bonus goes away if you make object B instead of A.
-
-And no, there aren't rollover successes during crafting. You CAN, with Mortal crafting, upgrade from "normal" to "fine" or "exceptional", but that doesn't apply to Artifacts (which are already "perfect").
-
 # Background
 ## Crafter's Aide
 * 0-You are on your own.

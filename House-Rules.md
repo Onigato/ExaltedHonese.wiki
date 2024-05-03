@@ -41,6 +41,9 @@ Taking Huge two or three times on Warform is just... rude.
 
 ##  Half Caste Solars 
 Onigato- Half Castes can Learn Solar Circle Sorcery they must meet the minimum requirement in order to do so.
+# Crafting
+## Repeat Business
+It's a +5 dice for repeat business. But that repeat business bonus disappears if you don't work on the exact same pattern in a fortnight, i.e. you go adventuring for raw materials again and you lose the rhythm. Of course the repeat-business bonus goes away if you make object B instead of A.
 
 # General
 ## Offence

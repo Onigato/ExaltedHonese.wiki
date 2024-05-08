@@ -70,6 +70,9 @@ Focused on textile and dyework, held by [Kaizoku Keas](https://github.com/Onigat
 ### Chitou of House Caras
 Focused on mining and metal work, held by [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)
 
+# Neighbour
+Hon's neighbour are mostly located to it's south and north. There are also some to the east, but they are much thinner on the ground than the other direction. The Western Neighbour don't exist because Oni said nothing of fish people.
+
 # Topography and Climate
 
 ## Weather 

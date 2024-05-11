@@ -13,6 +13,9 @@ The baseline to Attune an Artifact, either as a natively matching Magical Materi
 ### Crafting
 An artifact of rating X may be used in placed of X exotic component if it is strongly aligned with the intended new artifact. Otherwise it may count as a single exotic component.
 
+## Command
+Command 5 instead of granting a legion gives 1 000 soldiers. As such Command is indicative of one's own unit and less their army as a whole.
+
 ## Influence
 Influence doesn't work in the way RAW work. It's too damned silly. Instead your Influence is going to have a range, and the narrower the range the better it works within that range. It also works a little bit like Contacts, primary range and lower influence in a larger range.
 

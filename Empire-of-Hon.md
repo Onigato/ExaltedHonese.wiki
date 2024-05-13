@@ -12,6 +12,21 @@ Hon uses the Silver Standard for most transactions, with the Honese Dinar actual
 
 There is a fixed purchase cost for some staple foods though, one Yen for a day's rice ration, four Mites for a loaf of (heavily regulated to be a pound) bread.
 
+## Underwear
+In Hon you would probably have 4 main types loincloth/brief, Fudoshi, breeches, and long John's. They would be made on average of cotton or linen, in the more expensive part of town possibly wool or silk and goat hair if the fabric could be produced. Your poor people would probably wear the loincloth or breeches because they are cheep and durrible if made of linen or cotton. The middle class might wear all of the above but still linen or cotton and the rich would wear the mostlikely all but the loin cloth and silk or mohair would be available at that price point. Or as is custom in warm moist climates one of my favorites Nothing at all.
+For females the styles would be almost identical i would think except the breeches would have a split center for ease of convenience like a middle ages europeon bloomer same materials.
+
+
+Fudoshi definitely, under hanfu and kimono (middle class and upper class respectively). laborers would be wearing breeches and trouser-like clothing for the extra mobility, so their fudoshi would be tied slightly differently than that under hanfu or kimono. Actual loincloths would be relatively rare for anyone not in the poorest classes or while participating in really mucky farming or high-exertion sports (wrestling/sumai, water polo, things that a fudoshi would unravel). 
+
+What we consider boxers or undershorts would basically be unheard of, elastic isn't a thing in Honese culture (or anywhere really) so anything with a standard "waistband" would be right out. Drawstring undergarments aren't Honese in style, but Lookshy, the Northern countries, and the Southern countries would be using them pretty extensively.
+
+Commando isn't unheard of, but isn't exactly the norm either. Anywhere in Creation.
+
+Women's wear would depend on their cycle, but for the most part fudoshi would be the norm, with an easily cleaned and replaced sanitary towel during menstruation. 
+
+Material would be fairly similar to Hailstorm's outline, with coarser cloth being common in the lower class (coarse flax/cattail linen and "homespun" woolens), cotton and finer linens for the middle class, and silk or angora-esque materials for the upper class. All woven, not knitted, of course.
+
 ## Wedding Arrangments and Contracts
 In DB society it is often common for them to spend at least the first 100-200 years in some form of training either schooling, apprenticeship, scorsarium, or military. Due to the want for pure bloodlines, it is considered normal for DBs to procreate once every 50 years. This can lead to marriages. These marriages often have certain doweries or agreements based on class and station.
 

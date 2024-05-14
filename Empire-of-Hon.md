@@ -27,7 +27,16 @@ Women's wear would depend on their cycle, but for the most part fudoshi would be
 
 Material would be fairly similar to Hailstorm's outline, with coarser cloth being common in the lower class (coarse flax/cattail linen and "homespun" woolens), cotton and finer linens for the middle class, and silk or angora-esque materials for the upper class. All woven, not knitted, of course.
 
-## Wedding Arrangments and Contracts
+## Wedding
+Onigato — 09/22/2023 7:32 PM
+Is this in order of "highest ranked to lowest ranked"? 
+
+Because it'd be a bit different list for Kaizoku's marriage prospects. 
+
+Imperial Family > Daimyo > Taimyo > Jito == High Gens == Honese Military DB > Mayor/City-level Honese Noble == Honese Military Rank == Low Gens == Marukani Noble > Noble from elsewhere in the Confederation > Noble from elsewhere in the Hundred Rivers Alliance > Wealthy Guild Factor == non-Gens or non-Noble DB > Wealthy Non-Guild Factor/Merchant > Honese Wealthy Peasant > Wealthy Adventurer > Literally anybody else from the Scavenger Lands who doesn't have some horrifying and debilitating disease > Anyone who has a horrifying and debilitating disease from the Scavenger Lands > Dynast DB > Realm Patrician > Realm Non-Noble > Realm Slave. 
+
+
+### Arrangments and Contracts
 In DB society it is often common for them to spend at least the first 100-200 years in some form of training either schooling, apprenticeship, scorsarium, or military. Due to the want for pure bloodlines, it is considered normal for DBs to procreate once every 50 years. This can lead to marriages. These marriages often have certain doweries or agreements based on class and station.
 
 Upper-economic class and you're dealing with EXTENSIVE negotiation between the families, contracts, writs, and rights, etcetera etcetera etcetera. Nobility USUALLY also has a lot of this but with different points of order in the "pre-nuptial agreements".

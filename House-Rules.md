@@ -81,7 +81,18 @@ Ruling, if an E4+ Celestial has children with a Terrestrial of HIGHER Essence, t
 
 If the Celestial is of EQUAL OR GREATER Essence, then the child would have ZERO chance of being a DB, instead the Half-Caste rules apply, with the Inheritance rating applying automatically. They still roll the die, if they WOULD have Exalted DB with the DB parent being higher Essence they ALSO have to buy the Terrestrial Heritage Merit. 
 
-## Crafting
+# Crafting
+## Crafting Manse
+* Rated M1-3, required dots of relevant Craft+Lore+Occult+Specialties at 12
+* Rated M4, required dots of relevant Craft+Lore+Occult+Specialties at 15
+* Rated M5, required dots of relevant Craft+Lore+Occult+Specialties at 20
+### Design roll
+Designing a manse is a dramatic action requiring a month of in-game work, followed by a roll of (Intelligence + [the architect’s lowest rating in Craft, Lore or Occult]) at a difficulty of the manse’s intended rating. Other characters with sufficient Ability totals to build the manse may check the results, providing limited cooperation. If the roll fails, the character finds flaws in the blueprint and must start over from scratch. If the roll succeeds, actual construction may begin. In the event of a botch, the character’s designs include fatal flaws that will make the manse collapse or even explode within a month of its construction.
+
+If a character wants to channel a manse’s Essence into a specific power, she needs Lore and Occult scores of at least (power’s point value + 2). For each power she intends to design into the manse, her player rolls (Intelligence + [lowest of Occult or Lore]), difficulty of (power’s point value + 3). Even if a manse’s “power” is completely passive (such as being defensible as a fortress), the character still needs to harmonize the structures needed for channeling Essence with this other architectural purpose.
+
+If a character wants to channel a manse’s Essence into a specific stone, she needs Lore and Occult scores of at least the stone's rating. Her player rolls (Intelligence + [lowest of Occult or Lore]), difficulty of (stone’s rating + 3). If the character isn't trying to design for a particular stone than the needed rating is effectively 2 less.
+## Crafting Artifact
 * Each Artifact will require a number of successes 10/30/60/100/250
 * Take -2d if working with an exaltation material not of your type, such as Solar and Soulsteel, unless the appropriate exalt type helps.
 * Each check is done in 1 season increment, vs the Rating of the Artifact+2

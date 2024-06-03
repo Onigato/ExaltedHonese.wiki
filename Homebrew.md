@@ -1,6 +1,13 @@
 # Mandate of the Demon Wizard
 The following section of the wiki houses ingame rules and rulings as stated by the Demon Wizard in Discord discussions. They are final until otherwise stated. May contain source material references for future use. 
 
+# Festivals of the Moon
+On the New Moon of each Ascending Month, the first Quarter of each Resplendent Month, and the Full Moon of each Descending Month there is a larger Festival Day to Luna
+
+On the First Day of Each Month is Sol's Festival
+
+On the Last Day of each Month of Air is Mercury's Day, Last Day of each month of Water is Venus's Day, Last Day of each month of Earth is Mar's Day, Last Day of each Month of Wood is Jupiter's Day, Last Day of each Month of Fire is Saturn's day (with an especial festival on the last day of Descending Fire marking the end of the year).
+
 # Background
 ## Crafter's Aide
 * 0-You are on your own.

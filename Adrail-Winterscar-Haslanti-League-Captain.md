@@ -437,11 +437,11 @@ time the character studies the persons habits and nature,
 absorbing them the same way she will steal the persons body.
 Some Lunars watch their victims covertly during the process;
 others hunt the target viciously, tormenting him and studying
-his reactions until the fi nal blow. The latter method is faster
-but more diffi cult to perform in high-population areas. Either
-way, its murder (unless the Lunar has Life of the Hummingbird
-and merely takes a persons shape temporarily). Taking
-a humans Hearts Blood triggers a Compassion roll in any
+his reactions until the final blow. The latter method is faster
+but more difficult to perform in high-population areas. Either
+way, it murder (unless the Lunar has Life of the Hummingbird
+and merely takes a person's shape temporarily). Taking
+a human Hearts Blood triggers a Compassion roll in any
 character with Compassion 3 or greater, and each success
 adds one point of Limit to the Lunars total, no matter what
 his dominant Virtue may be.
@@ -449,11 +449,11 @@ Lunars pursue human forms for many reasons: Having
 even a single human false form is useful when ones true form
 becomes dangerous and an animal shape is inappropriate.
 Some human forms are useful for their identities becoming
-Great Forks Minister of Lore is a signifi cant advantage. Finally, different human forms may have access to different
-resources. Stealing a wealthy merchants form gives the
+Great Forks Minister of Lore is a significant advantage. Finally, different human forms may have access to different
+resources. Stealing a wealthy merchant form gives the
 character a lot of money to throw around, and becoming a
 friendly socialite comes with a host of contacts and allies.
-Lunar Exalted may benefi t from these stolen Backgrounds
+Lunar Exalted may benefit from these stolen Backgrounds
 temporarily, but they require effort to maintain otherwise,
 the investments dry up, and friends forget about the person
 who is no longer often around.
@@ -461,12 +461,12 @@ Exalted and other human creatures may have Charms
 and other powers of their own. Taking on ones form through
 the sacred hunt does not give the Lunar access to any of their
 Essence-based powers. Taking a Lunars form in this way
-provides only the Lunars human true form, not the spirit
+provides only the Lunar's human true form, not the spirit
 shape or any other form the victim might know. For that, a
 character needs Taste of Lunas Champions.</td>
 </tr>
 <tr>
-    <td>*Quicksliver Second Face*</td>
+    <td>*Quicksilver Second Face*</td>
     <td>Perminant</td>
     <td>1M</td>
     <td>Faster Change</td>
@@ -476,7 +476,7 @@ action, which is Speed 5. He can change more quickly between
 any two forms for the extra cost.</td>
 </tr>
 <tr>
-    <td>*Deadly Beastman Transfermation*(DBT)</td>
+    <td>*Deadly Beastman Transformation*(DBT)</td>
     <td>Perminant</td>
     <td>1M</td>
     <td>Allows Warform</td>

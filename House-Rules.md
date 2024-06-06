@@ -3,6 +3,7 @@
 # Abilities
 ## Craft
 The most trained craft is trained as normal. Other Crafts need half xp and take half the training time.
+Complex craft such as an iron clad airship might require multiple craft abilities such as in this case a combination of Wood for the Hull, Fire for the armor and Water for the balloon.
 
 # Background
 Background and merits can be trained and then purchase at a cost of 3xp per dots. That training can also apply to relevant Attributes or Abilities such as melee and war when training with new Soldiers for the Command background.

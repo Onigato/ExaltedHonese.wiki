@@ -70,6 +70,10 @@ H.R. is what everyone calls Hibusa Rimoku, the person in charge of filing intra-
 ## San-san
 A magistrate assigned to work under Kaizoku.
 
+# Military
+## Dragon Lords
+### Chuyon Fong, General of Foot of the East
+Mortal commander
 # Temples
 ## Saturn
 ### High Priestess Kordito

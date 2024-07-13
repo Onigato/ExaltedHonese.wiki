@@ -51,6 +51,10 @@ Lower-class, there generally wouldn't BE a formal "proposal of marriage", the tw
 ## Jito
 ### Mófǎ Shǐyòng
 Son of a Jito from the southern region, total dumb dumb of a courtier. Trading with Thorn and seems to be linked with the assassins.
+### Other Houses
+## Defunc House Niwatori
+Joked as the Niwatori no Ashi family after they lost face after Kaizoku busted their scam of using thaumaturgie to transform regular chicken leg into what should have been fancy duck legs. The entire house in now defunct after their attack on Hon during the Calibration of RY768.
+
 
 # Magistracy
 ## Fujiwase Ayuka

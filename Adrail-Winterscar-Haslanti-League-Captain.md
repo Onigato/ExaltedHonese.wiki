@@ -576,5 +576,6 @@ a character learns a Charm with the Gift keyword, she gains
 abilities that she can activate automatically when she dons.</td>
 </tr>
 
+
 </body>
 </html>

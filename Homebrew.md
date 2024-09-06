@@ -1,6 +1,8 @@
 # Mandate of the Demon Wizard
 The following section of the wiki houses ingame rules and rulings as stated by the Demon Wizard in Discord discussions. They are final until otherwise stated. May contain source material references for future use. 
 
+The Solar/Abyssal Charm (Ability) Essence Flow does ***NOT*** have any Errata on it. The Errata on that Charm is stupid and so I have decided to ignore it. The Charm will continue to allow you to use the First, Second, or Third (Ability) Excellencies as "Innate Powers", meaning as Not-A-Charm. It remains incompatible with the Infinite (Ability) Mastery [pay up front, don't pay as much/anything at all per-use of the 1st, 2nd, 3rd], and of course the 1st/2nd remain incompatible with the 3rd for any given roll.
+
 # Festivals of the Moon
 On the New Moon of each Ascending Month, the first Quarter of each Resplendent Month, and the Full Moon of each Descending Month there is a larger Festival Day to Luna
 

@@ -420,6 +420,20 @@ has Charisma 2. Purchasing the Charm in this way requires a
 Perception Excellency instead of a Charisma Excellency.</td>
 </tr>
 <tr>
+    <td>Grizzly Attitude</td>
+    <td>Reflexive(Step 6)</td>
+    <td>One Action</td>
+    <td>4M</td>
+    <td>The Lunar throws himself headlong into the blows meant
+for his ward, trusting to Luna’s grace and his own superhuman
+resilience to see him through. While the Lunar is protecting a
+character with a Defend Other action, he may use this Charm
+to prevent any attackers from targeting the warded character
+even if they overcome the Lunar’s interposed DV with their
+attack roll, forcing them to instead direct their attacks against
+the Lunar for the duration.</td>
+</tr>
+<tr>
     <td>*Towering Beast Form*</td>
     <td>Perminant</td>
     <td>1M or 2M</td>

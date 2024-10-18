@@ -119,7 +119,9 @@ If a character wants to channel a manse’s Essence into a specific stone, she n
 ### Repeat
 A +5 dice for repeat business is awarded to the crafter. But that repeat business bonus disappears if you don't work on the exact same pattern in a fortnight, i.e. you go adventuring for raw materials again and you lose the rhythm. Of course, the repeat-business bonus goes away if you make object B instead of A.
 ### Charm Rulings for Game
+<h4>Overdrive Mote Pool Charms Errata's</h4>
 Errata removing mote regaining charms are changed to add the errated charm as an additional charm to the list which requires the prerequisite of the charm they were supposed to replace but the mote regaining charms still are available to acquire
 
-####Halting the Scarlet Flow(Lunar Charm)
+<h4>Halting the Scarlet Flow(Lunar Charm)</h4>
 The cost of the charm is indicated as 2m+ the + is not clearly defined as the storyteller it is decided that the + indicates that for an additional 2m  cost per level, you can heal another level of Lethal damage. This is restricted to the Characters Stamina for the number of health levels they may heal.  
+For example Relentless Hailstorm has a stamina of 4 with this ruling they may spend up to 8m to heal 4 levels of lethal damage.

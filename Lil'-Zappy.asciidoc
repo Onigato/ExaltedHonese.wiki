@@ -1,0 +1,33 @@
+A "Shocker Lizard" familiar for Leona
+
+Native to the Northern Ice, these diminutive creatures have been traded throughout Creation due to their fierce loyalty to their bonded partners, exceptional protective instincts, and usefulness as early warning animals. 
+
+S/D/S 1/5/3
+P/I/W/W 3/1/2/3
+
+Athletics 3 (Climbing +1)
+Awareness 3 (Scent +2)
+Dodge 3
+Integrity 1
+Martial Arts 1
+Resistance 2
+Stealth 3
+Survival 3
+Thrown 2 (Zap +2)
+
+*_Attacks:_*
+**Bite** Spd 5 Acc 6 Dam +2L Rate 1
+**Zap** Spd 5 Acc 9 Dam +4L Range 10 Rate 1/10 Actions Note: An electric charge which builds up in the collar ruff of the lizard and is discharged at will.
+
+Move 4 Dash 9
+Health -0/-1/-2/-4/I
+
+**Integrated Mutations**:
+Fangs - Bite does Lethal - Pox
+Tail - +2 Athletics on relevant rolls (Balance, Jumping Accuracy, etc) - Pox
+Diet - Exclusively carnivorous, exclusively still living prey - Debility
+Serpentine Tongue - Ignore Penalty for fighting Invisible foes - Pox
+Air Adaptation - Immune to "Numbing Cold" or similar Environmental Hazards - Pox (May be switched with Fire Adaptation for Southern versions)
+Tiny - +1 Dex, -2 Str, -1 Sta; Movement = Dex-1 per tick, Dash Dex + 4 per tick; Removes 1x -1 and 1x -2 Health Box; Attackers suffer -2e to attack creature (-1e if creature is immobilized) - Affliction
+Short Life - Maximum natural age for Shocker Lizards in domestication is 12 years - Deformity
+"Dragon's Breath"/Zap - Accuracy Dex + Thrown; Damage +(Sta + Ess)L; Range 10; Rate 1/10 Actions Notes: Elementally aligned effect, electrical in this case. - Abomination 

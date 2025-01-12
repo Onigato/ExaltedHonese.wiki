@@ -8,6 +8,8 @@
 * [Wei Da](https://github.com/Onigato/ExaltedHonese/wiki/Wei-Da)
 ## (Exalted)
 * [Relentless Hailstorm](https://github.com/Onigato/ExaltedHonese/wiki/Adrail-Winterscar-Haslanti-League-Captain#-relentless-hailstorm-full-moon-lunar-exalt)
+* [Leona]
+* [Lil' Zappy](https://github.com/Onigato/ExaltedHonese/wiki/Lil'-Zappy)
 ## (Supporting Characters)
 ### Honese
 * [Emperor Hon Jianhu](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu)

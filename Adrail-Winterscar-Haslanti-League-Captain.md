@@ -250,7 +250,8 @@ Wei Da and Snow Cat the two walk into the North Gate of Iceholm after traversing
 Having Been led by Snow Cat to an undisclosed Location. They arrive at what looks like Ziguraut in the mountains the group disembarks the ship and is led into the bowels of the structure. This is the Second Manse that the team has encountered. They are allowed to attune to the manse all save Serus are able to do so without much trouble. Young Serus continues to struggle and Hailstorm and Wei Da practice learning Claw Speak with Snow Cat. Before they leave Adrail is given a small translucent clear stone that appears to vanish underwater. he places it in the socket for his Dire Chain tattoo and it melds into his flesh. Snow Cat remains at the manse and the crew heads south to Hon!
 
 <h2> Hon Again, Hon Again Jiggity Jog! <h2>
-The split wind at the comment of her new captain and crew ferry the foreigners south homeward to Honsuni. Upon arrival in the Chito of the 
+
+The split wind at the command of her new captain and crew ferry the foreigners south homeward to Honsuni. Upon arrival in the Chito Keas the crew stops off at the home of the Magistraight the team spends a few days in residence when an unexpected visitor arrives.  
 
 ## Charms & Knacks ##
 <table style="border:20px solid black" id="HailstormCharms">

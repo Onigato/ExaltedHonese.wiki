@@ -247,12 +247,12 @@ Upon entering the cave the dynamic dupes notice a giant pool of steaming water. 
 
 Wei Da and Snow Cat the two walk into the North Gate of Iceholm after traversing the last part of their journey on foot. Wei Da returns to the longhouse and is greeted by Serus and Lady Kaizoku. They ask where he and Master Adrail went. Wei Da explains they were taken by Snow Cat to the North for a set of trials and Tattoos. Kaizoku tells of the summons for Adrail by 21 Kestrals and the bureaucracy. They ask if that is where Adrail is and Wei Da informs them that Adrail did not return with him and Snow Cat hangs his head in sadness. Kaizoku begins to become distressed as she may have lost her way home. The trio emerges from the long house and begins to head toward the aerodrome to gain passage back to Honsuni when there is a large commotion herd from the North Gate. The trio rushes toward the uproar to see a large Mammoth charging the gate. Serus rushes to jump on the beast and try and bring it down as Wei Da and Serus try to stop the beast it veers to the side away from the open gate and behind a large snow mound. As they disappear out of sight the mammoth reverts to its human form and before them stands Adrail. Kaizoku arrives in time to see her thought-lost companion return. Hailstorm and the group return to Iceholm only to be ushered to The Longhouse to have Master Adrail account for his use of the ship during his time in Hon and to ask why the diplomat has yet to return with him. After some tense back and forth 2 Kestrals and the military council confer one to another and the party waits. After hours of deliberation, Hailstorm is brought before the bureaucracy and is relieved of his command of the Hailstorm. He is instead granted command of the Split Wind and additional crew is given to him including Xin Yu and Xin Yang a pair of Air Dragon Blood mechanics whom are familiar with the ship and will help to power it along with Hailstorm. A steward is also assigned to Hailstorm and the ship. Hailstorm tries to intimidate the steward but he somehow by the skin of his teeth manages to maintain his composure. The group boards the new boat the following day and Hailstorm addresses his crew. with a flourish of his Deadly Beastman Transformation and a loud booming command, he draws them to order and commands them to set sail for Honsuni. Snow Cat companies them for a short while leading them instead to a new Location. 
 
-Having Been led by Snow Cat to an undisclosed Location. They arrive at what looks like Ziguraut in the mountains the group disembarks the ship and is led into the bowels of the structure. This is the Second Manse that the team has encountered. They are allowed to attune to the manse all save Serus are able to do so without much trouble. Young Serus continues to struggle and Hailstorm and Wei Da practice learning Claw Speak with Snow Cat. Before they leave Adrail is given a small translucent clear stone that appears to vanish underwater. he places it in the socket for his Dire Chain tattoo and it melds into his flesh. Snow Cat remains at the manse and the crew heads south to Hon!
+Having been led by Snow Cat to an undisclosed Location. They arrive at what looks like Ziguraut in the mountains the group disembarks the ship and is led into the bowels of the structure. This is the Second Manse that the team has encountered. They are allowed to attune to the manse all save Serus are able to do so without much trouble. Young Serus continues to struggle and Hailstorm and Wei Da practice learning Claw Speak with Snow Cat. Before they leave Adrail is given a small translucent, clear stone that appears to vanish underwater. he places it in the socket for his Dire Chain tattoo and it melds into his flesh. Snow Cat remains at the manse and the crew heads south to Hon!
 
 <h2> Hon Again, Hon Again Jiggity Jog! <h2>
 
 The split wind at the command of her new captain and crew ferry the foreigners south homeward to Honsuni. Upon arrival in the Chito Keas the crew stops off at the home of the Magistraight the team spends a few days in residence when an unexpected visitor arrives.  
-
+# Character Abilities and stats # 
 ## Charms & Knacks ##
 <table style="border:20px solid black" id="HailstormCharms">
 <tr>
@@ -600,6 +600,223 @@ a character learns a Charm with the Gift keyword, she gains
 abilities that she can activate automatically when she dons.</td>
 </tr>
 
+### *Indicates a Knack ### 
+
+</table>
+
+## Statistics and Abilities ## 
+### Attributes ###
+<table style="border:20px solid black" id="HailstormAttributes">
+<tr>
+    <td>Attribute</td>
+    <td>Dots</td>
+    <td>Caste Favored/Favored</td>
+</tr>
+<tr>
+    <td>Strength</td>
+    <td>***</td>
+    <td>Y</td>
+</tr>
+<tr>
+    <td>Dexterity</td>
+    <td>****</td>
+    <td>Y</td>
+</tr>
+<tr>
+    <td>Stamina</td>
+    <td>****</td>
+    <td>Y</td>
+</tr>
+<tr>
+    <td>Charisma</td>
+    <td>****</td>
+    <td>N</td>
+</tr>
+<tr>
+    <td>Manipulation</td>
+    <td>****</td>
+    <td>N</td>
+</tr>
+<tr>
+    <td>Appearence</td>
+    <td>***</td>
+    <td>N</td>
+</tr>
+<tr>
+    <td>Intelligence</td>
+    <td>***</td>
+    <td>N</td>
+</tr>
+<tr>
+    <td>Wits</td>
+    <td>****</td>
+    <td>Y</td>
+<tr>
+    <td>Perception</td>
+    <td>**</td>
+    <td>N</td>
+</tr>
+</table>
+
+### Abilities ###
+<table style="border:20px solid black" id="HailstormAbilities">
+    <tr>
+      <td>Ability</td>
+      <td>Dots</td>
+      <td>Favored</td>
+      <td> Speciality</td>
+    </tr>
+    <tr>
+      <td>Archery</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Athletics</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+        <tr>
+      <td>Awareness</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Dodge</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Integrity</td>
+      <td>*</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Martial Arts</td>
+      <td>***</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Melee</td>
+      <td>*</td>
+      <td>N</td>
+      <td>Binding Chain **, Cracked with Pain *</td>
+    </tr>
+    <tr>
+      <td>Resistance</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Thown</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>War</td>
+      <td>***</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Craft</td>
+      <td>***</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Larceny</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Linguistics</td>
+      <td>****</td>
+      <td>Y</td>
+      <td>Skyspeach, Riverspeak, Old Realm, Low Realm, Claw Speak, Skypeach- Icewalker Diolect</td>
+    </tr>
+    <tr>
+      <td>Performance</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Pressence</td>
+      <td>**</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ride</td>
+      <td>*</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sail</td>
+      <td>*****</td>
+      <td>Y</td>
+      <td>Weathering the Storm *, Pursuit ***</td>
+    </tr>
+    <tr>
+      <td>Socialize</td>
+      <td>***</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stealth</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Survival</td>
+      <td>***</td>
+      <td>Y</td>
+      <td>Geography *, Internal Compas *</td>
+    </tr>
+    <tr>
+      <td>Bureacracy</td>
+      <td>*****</td>
+      <td>Y</td>
+      <td>Bending the Rules *</td>
+    </tr>
+    <tr>
+      <td>Investigation</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Lore</td>
+      <td>****</td>
+      <td>Y</td>
+      <td>First Age Machines *</td>
+    </tr>
+    <tr>
+      <td>Medicine</td>
+      <td></td>
+      <td>N</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Occult</td>
+      <td>****</td>
+      <td>N</td>
+      <td></td>
+    </tr>
+</table>
 
 </body>
 </html>

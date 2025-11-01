@@ -86,6 +86,9 @@ Ruling, if an E4+ Celestial has children with a Terrestrial of HIGHER Essence, t
 
 If the Celestial is of EQUAL OR GREATER Essence, then the child would have ZERO chance of being a DB, instead the Half-Caste rules apply, with the Inheritance rating applying automatically. They still roll the die, if they WOULD have Exalted DB with the DB parent being higher Essence they ALSO have to buy the Terrestrial Heritage Merit. 
 
+## Downtime
+Players may bank up to two weeks of downtime, with any single downtime longer than a week needing to be designated at the time instead of banked.
+
 # Crafting
 ## Crafting Manse
 * Rated M1-3, required dots of relevant Craft+Lore+Occult+Specialties at 12

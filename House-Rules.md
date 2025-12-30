@@ -134,5 +134,5 @@ Steadfast Yeddim only negates the wound penalties of the Stamina *AT THAT MOMENT
 
 And since Lunars have that silly little "Deadly Beastman Transformation" thing (absurd, what were the devs thinking!?!?! 🙂 ), if your DBT takes you from, say, Sta 3 to Sta 4, in human form you naturally negate -1's, in DBT you naturally negate -2's (assuming you spent the 4m up front to do so).
 
-#Application of Scorcery and Charm Order
+# Application of Scorcery and Charm Order
 The order of application shall be native Attribute or Ability, then Sorcery spell effects, then Charm modifications. Thus in the case of a Lunar use of Unbreakable Bones of Stone spell would increase the Attribute prior to use of enhancing charms for said attribute. Thus, the increase is considered native for things like soak, feats of strength and caps for mote expandatures.

@@ -128,3 +128,11 @@ Errata removing mote regaining charms are changed to add the errated charm as an
 <h4>Halting the Scarlet Flow(Lunar Charm)</h4>
 The cost of the charm is indicated as 2m+ the + is not clearly defined as the storyteller it is decided that the + indicates that for an additional 2m  cost per level, you can heal another level of Lethal damage. This is restricted to the Characters Stamina for the number of health levels they may heal.  
 For example Relentless Hailstorm has a stamina of 4 with this ruling they may spend up to 8m to heal 4 levels of lethal damage.
+
+<h4>Lunar Excellencies and Charm interaction: Steadfast Yeddim Meditation</h4>
+Steadfast Yeddim only negates the wound penalties of the Stamina *AT THAT MOMENT*. So, you naturally have Stamina 4? Yeddim naturally negates all wound penalties to the -2 boxes (assuming you'd spent the 4m to make it so). But you have a -4 box filled and need to not be suffering that penalty for a single instant? Spend 4m on 2nd Sta at 2 successes, or buy dice, roll them, and get at least 2 successes that way. Then, for that single instant your Stamina IS 8 for the purposes of Yeddim's effects. But only for that instant. You have a flurry you need to get off, and you need to NOT be suffering the wound penalties for the whole flurry? You have to use 1st/2nd Stamina for each action in the flurry.
+
+And since Lunars have that silly little "Deadly Beastman Transformation" thing (absurd, what were the devs thinking!?!?! 🙂 ), if your DBT takes you from, say, Sta 3 to Sta 4, in human form you naturally negate -1's, in DBT you naturally negate -2's (assuming you spent the 4m up front to do so).
+
+#Application of Scorcery and Charm Order
+The order of application shall be native Attribute or Ability, then Sorcery spell effects, then Charm modifications. Thus in the case of a Lunar use of Unbreakable Bones of Stone spell would increase the Attribute prior to use of enhancing charms for said attribute. Thus, the increase is considered native for things like soak, feats of strength and caps for mote expandatures.

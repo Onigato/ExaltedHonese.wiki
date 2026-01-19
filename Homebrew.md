@@ -41,6 +41,8 @@ Prerequisite Charms: Legendary Scholar Curriculum
 
 As Mighty Training of the Sun's Legion, except improves Harmonious Academic Methodology instead.
 
+Cadaverous Torpor Technique- Remove the Stackable keyword from this charm
+
 # Knacks
 Silver Moon Changes Tides:
 Prereqs: Terrifying Beastman Alteration, Perfected

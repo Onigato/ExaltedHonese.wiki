@@ -13,6 +13,7 @@
 ## (Supporting Characters)
 ### Honese
 * [Emperor Hon Jianhu](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Jianhu)
+* [Emperor Hon Xiahua](https://github.com/Onigato/ExaltedHonese/wiki/Emperor-Hon-Xiahua)
 * [Diamond Orchid](https://github.com/Onigato/ExaltedHonese/wiki/Diamond-Orchid)
 * [Kegan Caras](https://github.com/Onigato/ExaltedHonese/wiki/Kegan-Caras)
 * [Fulmine](https://github.com/Onigato/ExaltedHonese/wiki/Fulmine)

@@ -43,6 +43,16 @@ As Mighty Training of the Sun's Legion, except improves Harmonious Academic Meth
 
 Cadaverous Torpor Technique- Remove the Stackable keyword from this charm
 
+### Rousing the Small Gods
+Cost: Varies; Mins: Occult 5 (Wits 4 Lunar Only), Essence 4
+Type: Simple
+Keyword: Stackable (Purchasable again at E6, E8, and E10)
+Duration: Permanent 
+Prerequisite Charms: 2x Occult or Wits Excellencies (including 4th, 5th and 6th excellencies for those that have them)
+
+An Exalt who has attuned to an Artifact may attempt to commune with the Small God of their Artifact. This is a Cha + Performance Extended Check against the Artifact rating x 5, 1 hour per roll, at a base difficulty equal to the Artifact rating. The Exalt must commit motes equal to 3x the Artifact's rating for the duration of the attempt, if successful the Charms are returned in full immediately. No Charms except Excellencies may be used on these rolls. Failure at any point means that the effort is lost and must be restarted from the beginning, and that the Exalt must soak [(Artifact's Rating + Exalt's Essence) x 3B] without Charms or Armor. They may not attempt to start the process again for a day and an hour. Any Botch escalates the damage to Lethal with the same restrictions and may not be restart the process for a year and a day. 
+Success means that the Exalt and the Small God have achieved an accord, and begin to operate together to further enhance the Artifact. The Small God begins to accumulate XP at one per every three XP the Exalt earns. This is tracked separately and is not an active shunting of the XP, but is instead a passive effect. The Exalt gains access to blessings and Charm effects from the Small God, dependent on the will of the Small God. The personality of the Small God is determined by the GM, as is their acceptance of the compact. The Small God will abide by the contract under all circumstances, but may be "difficult" or even fully argumentative towards the Exalt. If the Artifact has not naturally reached the point of Awakening (a century of regular use) the Small God may be simple and unformed in personality. 
+
 # Knacks
 Silver Moon Changes Tides:
 Prereqs: Terrifying Beastman Alteration, Perfected

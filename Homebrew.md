@@ -67,6 +67,22 @@ use this knack's ability while in the Wyld may do so once per season.
 This Knack may be required at 7 Ess/ 7 Sta which allows the ability to 
 be used once a month outside the Wyld and at will within.
 
+# Thaumaturgies
+
+_Sensing Life's First Pulse_ **(1, Medicine 2)**
+
+The ritual allows the thaumaturge to detect
+the first beats of a new life in the target
+up to 1 month post conception. The thaumaturge
+collects a sample of the target's urine and mixes
+it with purified salt. The salt is spread across
+the surface of a drum or a piece of leather
+stretched tight. The target then places a limb
+on or near the membrane, and the echoes of the new life's
+heartbeat are heard or felt on the surface of the membrane.
+If more than one new life exists, the echoes will change tempo
+to reflect the multiple offspring.
+
 # Misc additions
 
 Breastpumps are a thing non-artifact items Resource 1 Resource 2 for ex quality.

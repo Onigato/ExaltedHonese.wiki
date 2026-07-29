@@ -1,0 +1,2 @@
+#From the many they became one!
+The Haslanti League as known in the second age is the direct result of the fusion of many barbarian tribes from across the frozen North. Not all joined but the 3 largest did under the urging of Gwer Marrowgar a Changing Moon Lunar who wanted to rid the North of the Guilds slave influence. He lead the tribes into battle against the Guild three times and on the fourth he watched as the will of man stood stronge and 

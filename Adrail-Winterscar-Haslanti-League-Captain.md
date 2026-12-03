@@ -65,6 +65,9 @@ Adrail has been taken in by the Prosperous Men of the League he wishes to grow h
 </head>
 <body>
 Adrail finds himself walking through the streets of this unfamiliar city of Honsuni. He is looking for two individuals, his crewmembers Wray Longfist and Torray Gris. They are two days overdue from a short shore leave they had taken in the city while the ship waited on the envoy to conduct their business. He has known them to do this only when there is gambling or women involved. He has asked around the local merchants about any such places and is directed to the establishment of a Mistress Sadira. She owns and operates a legal multi-complex house of entertainment that specializes in both. He arrives at the House of Many Veils and inquires about his crewmembers with the attendants. He is told that they are at the establishment imbibing and that they have racked up a small sum in charges. He asks the attendant to locate them and then send for the Mistress so that he may settle their tab and reclaim them from the place. While he is waiting, he is standing near the main bar on the ground floor observing as the hosts of this place ply their trade. The room is full of gambling tables, tables for drinking and behind a small indoor hedge a private section for important guests. As he is watching, he notices 10 persons robed in what could only be described as assassins' outfits make their way through the crowd of people toward this VIP section. One is even so brazen that one of the patrolling floor guards trips over them without even noticing. They all converge on this VIP section and leap over the hedge and attack a woman appearing to be enjoying themselves with some male consorts in the area. 
+</body>
+</html>
+
 <html>
 <head>
    <h2>The Crew of the Hailstorm</h2>
